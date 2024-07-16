@@ -28,4 +28,6 @@ Cartographer would not have been possible without the help of all these individu
 
 **Gizmo:** Wiki proofreading
 
+Additional Libraries and various help offered by Mulv, CooleyBrekka, and McTsts
+
 Thanks so much for the help!
