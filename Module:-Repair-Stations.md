@@ -44,8 +44,23 @@ The Tesseract is active regardless of if it is in the world or not, but can be d
 `/scoreboard players set $no_tesseract ca.gamerule 1`
 The Tesseract only activates and begins to work for a player once they walk within 7 blocks of it at least once.
 
+# Repair Station Upgrades
+There are 4 upgrade items for Repair Stations. These upgrades will improve various stats of the Repair Station. The items can be obtained by using `/trigger give_dev_box` and there are 4 Upgrade Items. Each can be used on a repair station 4 times. The Repair Station can only be reset by deleting and recreating the Repair Station.
+
+### Mending Moss
+Mending Moss reduces the XP cost of the Repair Station by 10% per upgrade.
+
+### Sulfur Simulacrum
+Sulfur Simulacrum grants a 10% chance for a repair to be "free". This means that the Repair has no material cost. (XP is unaffected.)
+
+### Repairing Runes
+Repairing Runes grant a 10% chance for a Bonus Repair. (This means that the Repair does not increase the XP or Lapis cost of the item.)
+
+### Absorbent Amethyst
+Absorbent Amethysts grant a one time +5% Max Durability to the item. This happens the first time the item is repaired by a Repair Station affected by Amethysts. If more Amethysts are later added to the station, the item will NOT gain any additional durability, it will retain the first modified maximum it has.
+
 # Repair Anvils
-Repair Station changes the functionality of vanilla anvils. When an anvil is right clicked, instead of bringing up its normal GUI, it instead brings up 6 buttons on the top of the anvil that can be left clicked. Left Clicking an option will break the anvil and fully repair the item in that slot of the player. This is a bonus repair (meaning repair costs are not increased) and it is portable, as the anvil can be picked up and taken with the player.
+Repair Station changes the functionality of vanilla anvils. When an anvil is right clicked, instead of bringing up its normal GUI, it instead brings up 6 buttons on the top of the anvil that can be left clicked. Left Clicking an option will break the anvil and fully repair the item in that slot of the player. This is a bonus repair (meaning repair costs are not increased) and it is portable, as the anvil can be picked up and taken with the player. Additionally, swapping the item slot of an item in the inventory with an anvil will consume one anvil from the stack and repair the item.
 
 # Modified Vanilla Crafting Recipes
 Repair Stations modifies the crafting recipe of Chain blocks to make Chains cost 3 Iron Nuggets instead of 1 Iron Ingot and 2 Iron Nuggets. This is so they can serve as the repair station material for Chainmail armor without costing more to repair than traditional Iron Armor.
