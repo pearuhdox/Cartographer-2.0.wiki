@@ -46,7 +46,7 @@ Multiplayer Shades are an optional mechanic that can be turned on separate from 
 
 Shades can be revived by a player sneaking and looking at them within 4.5 blocks of the Shade. After completing the channel effect, the owner of the Shade will be teleported back to the Shade, and the Shade will vanish, dropping its bundle at the feet of the owner player (restoring their items).
 
-Shades can also be right clicked with an empty hand to take the bundle from them, but this will forcibly despawn the Shade, preventing the owner from being teleported back to it (but protecting the bundle of items from any incoming death mode)
+Shades can be healed or provided Absorption via any source (such as a splash potion) to instantly revive their owner, without having to interact with them. The revived player appears with reduced health when revived this way.
 
 Note: Shades can be enabled in a world and if there is only one player, the mechanic will not activate. 2 players must be in the world for Shades to activate, even if the setting is turned on.
 
