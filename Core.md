@@ -18,7 +18,7 @@ The best way to download Cartographer with all current pushed code is to downloa
 It is important to note that no module in Cartographer will work properly without Core or the below Libraries. Make sure you include them in your world even though they do not add features!
 
 # Library Information
-Cartographer runs Gibbsly's LTOS library, which replaces all the loot tables for blocks and entities with identical ones that drop a marker item to detect if an entity was killed or block was broken. While using Cartographer, remove all replacements to vanilla loot tables and modify these Cartographer ones directly. Additionally, refer to Gibbsly's documentation on how to make your custom loot tables compatible with LTOS.
+Cartographer runs Gibbsly's LTOS library, which replaces all the loot tables for blocks and entities with identical ones that drop a marker item to detect if an entity was killed or block was broken. While using Cartographer, remove all added replacements to vanilla loot tables and modify these Cartographer ones directly. These can be found within Cartographer's Core datapack, in the minecraft datapack section. Additionally, refer to Gibbsly's documentation on how to make your custom loot tables compatible with LTOS.
 [https://github.com/gibbsly/ltos](https://github.com/gibbsly/ltos)
 
 # Event Handler API
