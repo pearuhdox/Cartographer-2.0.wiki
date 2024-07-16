@@ -15,7 +15,7 @@ Charon features a dev box that can be accessed by typing:
 This will give you the Charon dev box (as well as other installed dev boxes) and it contains two useful items.
 
 ## Respawn Statues
-These act as automatic beds. Place one and all survival mode players that walk within 12 blocks of them will have their spawn set to in front of the statue.
+These act as automatic beds. Place one and all survival mode players that left or right click on the statue will have their spawn set in front of the statue.
 
 ## Ambrosia
 This gives the player a point in the Boon score when consumed. While the player has points in the Boon score, they will lose 1 point instead of being affected by normal death rules the next time they die. Boons can be given by the mapmaker arbitrarily, this is an item that is already setup to give the drinker a Boon on use.
