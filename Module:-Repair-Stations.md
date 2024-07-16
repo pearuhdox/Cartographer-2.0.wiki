@@ -25,18 +25,6 @@ _These max values can be changed by changing the $xp_maximum and $lapis_maximum 
 
 Items with no specified costs will have a default cost of 8 Levels, 4 Lapis Lazuli, and 2-4 of the Material it is made of.
 
-## Repair Upgrades
-Repair Station has 4 upgrade materials that can be used on the station by right clicking on the anvil with it. This will add the upgrade to the table and take it from the player. A max of 4 of each upgrade can be placed on the table. These upgrades are:
-
-- Mending Moss: Reduces the XP cost of repairing by 10% per upgrade.
-- Sulfur Simulacrum: Gives +10% chance per upgrade to make the repair free. (The Repair costs no materials. XP is unaffected.)
-- Repairing Runes: Gives a +10% chance per upgrade to make the repair a bonus repair (The repair will not increase the Repair Costs by 50%)
-- Absorbent Amethyst: The repaired item will gain +40 Crystal Shield durability per upgrade. (Durability that is invisible that will be drained before any actual durability is drained.)
-
-Upgrades cannot be removed from the table, but a newly placed Repair Station will spawn with zero upgrades.
-
-The upgrades are provided inside the Repair Station dev box.
-
 # Repair Tesseract
 The Repair Tesseract is an additional station that will store the players items that reach 0 durability. When an item the player is using would break, the player receives a chat notification instead and the item is sent to the Repair Tesseract. The item can be purchased here for a small cost of the materials the item costs to repair. It will be bought at its lowest durability and can then be repaired at the Repair Station.
 
