@@ -47,6 +47,27 @@ Repairing Runes grant a 10% chance for a Bonus Repair. (This means that the Repa
 ### Absorbent Amethyst
 Absorbent Amethysts grant a one time +5% Max Durability to the item. This happens the first time the item is repaired by a Repair Station affected by Amethysts. If more Amethysts are later added to the station, the item will NOT gain any additional durability, it will retain the first modified maximum it has.
 
+# Custom Repair Recipes
+An item can be given a custom repair material to be repaired with in the repair station. This can be done in the minecraft:custom_data component with the custom_repair field.
+
+An example of a give command with this field is detailed here: `/give @s golden_sword[minecraft:custom_data={custom_repair:{material:"diamond",amount:2}}]`
+
+`material` is the material used to repair. `amount` is the amount of material cost per item.
+
+The following materials can be used as materials: `wooden`, `stone`, `golden`, `iron`, `diamond`, `netherite`, `leather`, `chain`, `turtle_scute`, `armadillo_scute`, `membrane`, `string`, `quartz`, `redstone`, `amethyst`, `copper`, `emerald`, `warped`, `carrot`, `prismarine`, `breeze_rod`, `ink`, `ender`, `gunpowder`, `glowstone`, `blaze_powder`, `blaze_rod`, `slime`, `magma`, `star`, `echo`, `shulker`.
+
+Some of these are abbreviated names for their resources:
+- membrane -> Phantom Membrane
+- warped -> Warped Fungus
+- ink -> Ink Sacs
+- ender -> Ender Pearl
+- glowstone -> Glowstone Dust
+- slime -> Slimeball
+- magma -> Magma Cream
+- star -> Nether Star
+- echo -> Echo Shard
+- shulker -> Shulker Shell
+
 # Repair Anvils
 Repair Station changes the functionality of vanilla anvils. When an anvil is right clicked, instead of bringing up its normal GUI, it instead brings up 6 buttons on the top of the anvil that can be left clicked. Left Clicking an option will break the anvil and fully repair the item in that slot of the player. This is a bonus repair (meaning repair costs are not increased) and it is portable, as the anvil can be picked up and taken with the player. Additionally, swapping the item slot of an item in the inventory with an anvil will consume one anvil from the stack and repair the item.
 
