@@ -1,5 +1,3 @@
-# Documentation for Custom Statuses v2 for Minecraft 1.21
-
 Custom Statuses run off an event system, where the status debuffs can be applied directly by events.
 Additionally, items can be given nbt to automatically inflict specific events on mob targets or the user.
 
