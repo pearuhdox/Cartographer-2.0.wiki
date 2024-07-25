@@ -506,12 +506,13 @@ Parameters:
 
 ## Nullify (Players and Mobs)
 
-Event Call: `function carto_event:api/create_single_entity_event {event:"custom_statuses/nullify",duration:900,delay:000,parameters:{cooldown:100,tick_command:"",proc_command:""},merge_behavior:"custom"}`
+Event Call: `function carto_event:api/create_single_entity_event {event:"custom_statuses/nullify",duration:900,delay:000,parameters:{tick_count:0,cooldown:100,tick_command:"",proc_command:""},merge_behavior:"custom"}`
 
 The event target blocks the damage of the next hit taken, which recharges on a cooldown.
 Non-player entities reduce the damage by 60% rather than fully dodging the attack.
 
 Parameters:
+- Tick Count: An internal parameter that does nothing but needs to be specified.
 - Cooldown: The number of ticks for the shield to refresh.
 - Tick Command: A command to run every tick this event is run.
 - Proc Command: A command to run every time this event activates.
