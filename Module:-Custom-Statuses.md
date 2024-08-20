@@ -454,6 +454,7 @@ Parameters:
 - Treat Targets: The number of players that can be affected by a treat pickup.
 - Fail Percent: The chance that a treat drops when the effect ends, if the entity has not taken damage. (0 is 0%, 100 is 100%)
 - Execute: The chance that when a treat drops, the event target instantly dies. (0 is 0%, 100 is 100%)
+- Owner: The Owner of this effect, used for chance calculation.
 - Visual: The item visual to use for the treat.
 - Tick Command: A command to run every tick this event is run.
 - Proc Command: A command to run when a treat is spawned.
