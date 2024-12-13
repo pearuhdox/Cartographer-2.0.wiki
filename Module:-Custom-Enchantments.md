@@ -264,18 +264,6 @@ In short, provides the holder with +1 Chaining Hit with this weapon per level, w
 
 ---
 
-### Reverb
-
-**Max Level:** 10
-**Allowed On Mobs:** No
-**Enchant Id:** `cartographer_custom_attributes:custom/reverb`
-
-Provides the holder with +1 Chaining Amount attribute per level. Additionally, provides +2.0 Chaining Chance attribute regardless of level.
-
-In short, provides the holder with +1 Chaining Hit with this weapon per level, with chains doing 25% of the weapon's damage.
-
----
-
 ### Technique
 
 **Max Level:** 10
