@@ -1,0 +1,1255 @@
+# Vanilla Changes
+
+## Base Changes
+
+Custom Enchantments make changes to most vanilla enchantments. In order to update vanilla enchant behavior, you will likely need to merge Cartographer Custom Enchantments' definition with your modified definition, depending on the enchant.
+
+Thorns, Unbreaking, and Infinity have modified behavior that needs to be combined with any changes you make. The changes are as follows:
+
+**Thorns:** Removed Durability Penalty when activating. Damage chance increased to 100% at all levels and is set to 1 damage per level. Increased the max level per item to 10.
+
+**Unbreaking:** Changed the formula for armor calculation to match the formula for tool calculation. Increased the max level per item to 10.
+
+**Infinity:** Added new tick behavior for consumable item support. Infinity will now allow block items or usable items with counts (food, potions, snowballs) to be infinite. See its definition below in Enchantments for information on what items are supported.
+
+Additionally - all vanilla enchantments have been set to having a weight of 1, aka the weight of Infinity. This makes every enchantment equally as likely from the enchanting table. This choice is made by default as all Cartographer Custom Enchantments have a weight of 1. This ensures that Vanilla enchantments such as Infinity can still appear on items in the enchanting table.
+
+All Cartographer Enchantments and Curses are added to their relevant tags but are not added to the `non_treasure.json` or `treasure.json` tags. They can appear in the enchanting table, as loot, or from villagers equivalent to existing enchantment categories.
+
+---
+
+## Custom Attributes Changes
+
+The following changes are made in Custom Attributes instead of Custom Enchantments:
+
+Aqua Affinity, Blast Protection, Depth Strider, Feather Falling, Fire Protection, Projectile Protection, Respiration, Soul Speed, and Swift Speed have the following changes:
+- These enchantments now apply in all slots.
+- These enchantments use a Cartographer handler to apply attributes
+- These enchantments do not apply their effects if the enchanted item is armor and held in either hand.
+- Enchant weights are set to 1 in the enchanting table.
+- When relevant, the max levels of these enchantments has been increased to 10. (Swift Sneak, Soul Speed, Respiration)
+
+---
+
+## Enchantment Rework Changes
+
+The additional optional pack, Cartographer Enchantment Rework - makes a couple of additional vanilla enchantment changes that are documented below.
+
+- Protection is classified as a treasure enchantment, rather than being available in the Enchanting Table.
+- Fire Protection, Projectile Protection, and Blast Protection are no longer obtainable, due to new replacements for them being introduced instead.
+- Frost Walker, Soul Speed, and Swift Sneak are no longer treasure enchantments, and are instead non_treasure enchantments.
+
+Cartographer - Enchantment Rework - does make modifications to the `treasure.json` and `non_treasure.json` files that will need to be combined with other datapacks for compatability.
+
+---
+
+# Enchantments
+
+Custom Enchantments are added by multiple packs and need to be enabled or disabled based on their individual packs. Individual tag configs are modified in each pack. By changing the tags, you can modify what is allowed to appear in enchant tables, loot, or villager trades. This section will detail which enchants are added by which packs as well as what enchantments will do.
+
+Most enchantments will work on mobs, with some exceptions. All enchantments can be applied via the enchantment command, or via an enchanted book. Most enchantments will combine up to level 10 on one item, with some scaling their effects infinitely if worn on multiple items. Some enchants have level restrictions based on functionality.
+
+Enchantments are added by 4 of Cartographer's Datapacks. Custom Attributes, Custom Enchantments, Custom Statuses, and Enchantment Rework all add enchantments with individual tag configs.
+
+---
+
+## Cartographer Enchant Rework
+
+### Hazard Protection
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_enchantment_rework:hazard_protection`
+
+Provides the wearer with [8% * level] fire, explosion, and magic damage resistance. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+
+---
+
+### Melee Protection
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_enchantment_rework:melee_protection`
+
+Provides the wearer with [8% * level] melee damage resistance. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+
+---
+
+### Projectile Protection
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_enchantment_rework:projectile_protection`
+
+Provides the wearer with [8% * level] projectile damage resistance. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+
+---
+
+## Cartographer Custom Attributes
+
+Custom Attributes enchantments use a directory `vanilla` or `custom` depending on the attribute they modify. If they modify a vanilla attribute, they are in the vanilla directory. If they modify a custom attribute, they are in the custom directory.
+
+All Custom Attributes Enchantments add attributes to the player. It is not recommended to use these enchantments in combination with items that directly modify items, and if you are not using them, to disable their appearance by modifying the tag files in Custom Attributes.
+
+---
+
+### Agility
+
+**Max Level:** 3
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:vanilla/agility`
+
+Provides the wearer with +1 Block of Jump Strength attribute per level.
+
+---
+
+### Amplitude
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:custom/amplitude`
+
+Provides the wearer with [10% * level] AoE Size Attribute, increasing the size of all AoE effects in Cartographer.
+
+---
+
+### Celerity
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:vanilla/celerity`
+
+Provides the wearer with [4% * level] Movement Speed attribute.
+
+---
+
+### Cloudstep
+
+**Max Level:** 1
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_attributes:custom/cloudstep`
+
+Provides the wearer with +1 Extra Jump Count Attribute.
+
+---
+
+### Dexterity
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:vanilla/dexterity`
+
+Provides the wearer with [10% * level] Attack Speed attribute.
+
+---
+
+### Echo
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:custom/echo`
+
+Provides the holder with +1 Restrike Hit attribute per level. Additionally, provides +2.0 Restrike Hit Chance attribute regardless of level. Additionally, provides -1 Restrike Hit Rate every 2 additional levels.
+
+In short, provides the holder with +1 Restrike Hit with this weapon per level, increasing in restrike speed with additional levels.
+
+---
+
+### Extended
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_attributes:vanilla/extended`
+
+Provides the user with [0.25 * level] Block and Entity Interaction Range Attribute.
+
+---
+
+### Finesse
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:vanilla/finesse`
+
+Provides the user with [5% * level] Attack Damage Attribute.
+
+---
+
+### Handling
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_attributes:vanilla/handling`
+
+Provides the user with [(7 + [level^2]/4)] Mining Efficiency Attribute.
+
+---
+
+### Immovable
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:vanilla/immovable`
+
+Provides the user with [0.1 * level] Knockback Resistance Attribute.
+
+---
+
+### Invigorated
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_attributes:custom/invigorated`
+
+Provides the user with [10% * level] Healing Power Attribute.
+
+---
+
+### Lifesteal
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:custom/lifesteal`
+
+Provides the user with [5% * level] Life Drain Chance Attribute. Additionally provides the user with +1 Life Drain Amount Attribute regardless of level.
+
+In short, provides the user a 5% chance per level to restore 2 health on attacking.
+
+---
+
+### Lucky
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:custom/lucky`
+
+Provides the user with [0.2 * level] Combat Luck Attribute.
+
+In short, a 20% chance per level to reroll negative RNG for a more favorable outcome. Past Level 5, guarantees one roll and adds a 20% chance per additional level for another reroll.
+
+---
+
+### Precision
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:custom/precision`
+
+Provides the user with [5% * level] Ranged Damage Attribute.
+
+Precision will not affect bows or crossbows that are not using Custom Ranged Damage.
+
+---
+
+### Resonance
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:custom/resonance`
+
+Provides the user with [10% * level] AoE Damage Attribute.
+
+---
+
+### Reverb
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_attributes:custom/reverb`
+
+Provides the holder with +1 Chaining Amount attribute per level. Additionally, provides +2.0 Chaining Chance attribute regardless of level.
+
+In short, provides the holder with +1 Chaining Hit with this weapon per level, with chains doing 25% of the weapon's damage.
+
+---
+
+### Reverb
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_attributes:custom/reverb`
+
+Provides the holder with +1 Chaining Amount attribute per level. Additionally, provides +2.0 Chaining Chance attribute regardless of level.
+
+In short, provides the holder with +1 Chaining Hit with this weapon per level, with chains doing 25% of the weapon's damage.
+
+---
+
+### Technique
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:custom/technique`
+
+Provides the holder with [10% per level] Precise Hit Chance Attribute.
+
+---
+
+### Traveling
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:vanilla/traveling`
+
+Provides the user with [1 * level] Step Height Attribute.
+
+---
+
+### Vitality
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:vanilla/vitality`
+
+Provides the user with [5% * level] Max Health Attribute.
+
+---
+
+### Windborn
+
+**Max Level:** 1
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_attributes:custom/windborn`
+
+Provides the user with +1 Airdash Attribute.
+
+---
+
+## Cartographer Custom Statuses
+
+Custom Statuses enchantments use a directory `kill` or `passive` depending on their behavior. Effects that trigger on player kills are in the kill directory, whereas passive effects are in the passive directory.
+
+Kill enchantments will also trigger when the user breaks a spawner, if the enchantment is on the pickaxe used to destroy the spawner. Only the level on the pickaxe will be used for this application.
+
+---
+
+### Bracing
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_statuses:kill/bracing`
+
+When the user kills an entity, they gain +1 Barricade Custom Status for 15 seconds. The user can store up to (level) Barricade charges.
+
+*The gains 1 shield every kill that blocks the next instance of damage, and can store up to (level) shields.*
+
+
+---
+
+### Evasion
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_statuses:passive/evasion`
+
+The user passively gains a [4% per level] Evasion Custom Status.
+
+*The user has a (4% per level) to dodge a hit.*
+
+---
+
+### Hastiness
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_statuses:kill/hastiness`
+
+When the user kills an entity, they gain a (10% * level) increase to Attack Speed and Mining Speed. This bonus lasts for 10 seconds.
+
+---
+
+### Lifeblood
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_statuses:kill/lifeblood`
+
+When the user kills an entity, they gain (1 * level) Absorption Health that lasts for 15 seconds. This can be stacked up to (4 * level) Absorption Health.
+
+---
+
+### Mightiness
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_statuses:kill/mightiness`
+
+When the user kills an entity, they gain a (10% * level) increase to Attack Damage. This bonus lasts for 10 seconds.
+
+---
+
+### Nullifying
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_statuses:passive/nullifying`
+
+The user passively gains a Nullifying Custom Status. The recharge time of this status is 15 seconds at level 1, reducing by 10% remaining duration per level.
+
+*The user negates the next instance of damage. This effect recharges in 15 seconds, reduced by additional levels.*
+
+---
+
+### Regeneration
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_statuses:passive/regeneration`
+
+The user passively gains a Regenertation Custom Status. This heals them at a rate of 1 health per 5 seconds at level 1, reducing by 10% remaining time per level.
+
+*The user heals over time 1 health every 5 seconds, quickened by additional levels.*
+
+---
+
+### Sapper
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_statuses:kill/sapper`
+
+When the user kills an entity, the user receives an instant heal of (1 * level) Health.
+
+---
+
+### Shielding
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_statuses:passive/shielding`
+
+The user passively gains an Absorption Custom Status when out of combat. This status recharges 1 Absorption every 3 seconds, reducing by 15% remaining time per level. Additionally, the cap of Absorption starts at 6, and increases by 2 per additional level, to a max of 12.
+
+The effect will pause for 8 seconds if the user takes damage but has Absorption remaining, and will pause for 16 seconds if the user exhausts all of their Absorption.
+
+*The user will generate an Absorption Shield while out of combat, the potency of which improves per level. The effect pauses when damage is taken.*
+
+---
+
+### Stealthiness
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_statuses:kill/stealthiness`
+
+When the user kills an entity, the user gains a Stealth Custom Status for 6 seconds. The Visibility Range of this effect is [18 - (3 * level)] blocks.
+
+*When the user kills an entity, they become Invisible to all mobs for 6 seconds, except for mobs within 18 - (3 * level) blocks. This effect ends early if the user attacks an entity or takes damage.*
+
+---
+
+### Swiftness
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_statuses:kill/swiftness`
+
+When the user kills an entity, they gain a (10% * level) increase to Movement Speed. This bonus lasts for 10 seconds.
+
+---
+
+## Cartographer Custom Enchantments
+
+Custom Enchantments features the bulk of enchantments offered by Cartographer. The pack features passive, tool, and weapon based enchantments of various types. They are split into their various categories with all information below.
+
+---
+
+### Passive Defense Enchantments
+
+#### Adrenaline
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/adrenaline`
+
+When you take direct damage, gain (2% * level) Movement Speed for 8 seconds, stacking up to 5 times.
+
+---
+
+#### Bulwark
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/bulwark`
+
+Receive (12% * level) enchantment resistance from repeated attacks within the last 3 seconds. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+
+---
+
+#### Courageous
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:passive/courageous`
+
+Receive (3% * level) enchantment resistance for every hostile mob targeting you. This caps at 4 mobs targeting you. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+
+---
+
+#### Diversion
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:passive/diversion`
+
+After taking damage from a mob, you have a (3% * level) chance to create a device that distracts enemies. The device will last for 6 seconds before expiring, and will pull aggro of all entities targeting you at the time of creation. Entities can attack the device and destroy it early.
+
+After triggering, Diversion will be placed on a soft cooldown for the next 10 hits before it can apply again.
+
+---
+
+#### Ethereal
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/ethereal`
+
+After taking damage from a mob, you gain an additional (3 * level) ticks of invulnerability frames.
+
+---
+
+#### Frenzy
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/frenzy`
+
+When you take direct damage, gain (2% * level) Attack Damage for 8 seconds, stacking up to 5 times.
+
+---
+
+#### Hardened
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/hardened`
+
+Receive (12% * level) enchantment resistance to damage if its type is identical to the last type of damage you took. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+
+---
+
+#### Inertia
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/inertia`
+
+Gain Inertia Stacks from moving, sprinting, and attacking. When you take direct damage from a mob, consume Inertia Stacks to take (12% * level) reduced damage.Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+
+---
+
+#### Poise
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/poise`
+
+Receive (12% * level) enchantment resistance if you are above 50% of your Max Health. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+
+---
+
+#### Sidestep
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/sidestep`
+
+Receive (12% * level) enchantment resistance if you have not taken a direct attack within the last 3 seconds. Receive (6% * level) enchantment resistance if you have not taken a direct attack within the last 1.5 seconds. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+
+---
+
+#### Steadfast
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/steadfast`
+
+Receive (12% * level) enchantment resistance if you are below 50% of your Max Health. Receive (6% * level) enchantment resistance if you have not taken a direct attack within the last 1.5 seconds. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+
+---
+
+#### Tenacity
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/tenacity`
+
+Receive 1 stack of Tenacity every time you regenerate 10% of your Max HP, maxing at 4 stacks. Each stack of Tenacity lasts 5 seconds, and each stack grants (3% * level) damage resistance. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+
+---
+
+#### Unseen
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:passive/unseen`
+
+Receive (12% * level) enchantment resistance when only being targeted by 1 mob. This value is reduced by (3% * level) for every hostile mob targeting you. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+
+---
+
+### Passive Offense Enchants
+
+#### Aberration
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/aberration`
+
+On kill, create an explosive slime that attacks nearby entities, exploding after 6 seconds. Slimes deal damage based on your weapon damage and explode after time ends.
+
+Additional levels will allow the slimes to split into 2 slimes +1/+2/+3/+4 times when they explode. After Level 5, damage increases instead. Split slimes deal less damage in a smaller area, and have smaller health pools.
+
+When equipped by mobs, their death creates a hostile Aberration instead.
+
+When placed on a pickaxe, this enchantment activates when you break a spawner, using the level on the pickaxe.
+
+---
+
+#### Deadeye
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/deadeye`
+
+While sprinting, fire projectiles at nearby entities. A projectile is fired every half second dealing (2 * level) damage. The same mob cannot be targeted by Deadeye for 1.5 seconds after being targeted.
+
+---
+
+#### Eruption
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/eruption`
+
+Hitting an entity for the first time with any damage will create an explosion centered on that enemy. Additional levels increase explosion damage. (Eruption can reoccur on a mob after 15 seconds.) Eruption cannot damage players through blocks.
+
+When placed on a pickaxe, this enchantment activates when you begin to break a spawner, using the level on the pickaxe.
+
+---
+
+#### Gravity
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/gravity`
+
+Hitting an entity while falling deals an additional +2 damage to the entity and knocks all other entities away from the primary target.
+
+---
+
+#### Induction
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/induction`
+
+Moving and attacking charges up Induction. When fully charged, your next attack will unleash a spark of chain lightning that damages nearby entities. The spark's damage is based on level and based on the weapon used.
+
+When placed on a pickaxe, this enchantment charges when breaking spawners and moving, and will activate when fully charged.
+
+---
+
+#### Momentum
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/momentum`
+
+Moving and attacking builds stacks of Momentum. When fully stacked, your next Melee attack deals +2 damage per level and knocks other nearby enemies away from the target. Using the full charge resets all stacks of Momentum.
+
+---
+
+#### Orbit
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/orbit`
+
+Attacking an entity has a chance to create a planetoid projectile that orbits you. The projectile deals damage to enemies it contacts based on your attacking weapon, and hits up to 4 entities before being destroyed.
+
+Mob owned planetoids only last for 2 hits instead and move slower.
+
+When placed on a pickaxe, this enchantment activates when you begin to break a spawner, using the level on the pickaxe.
+
+---
+
+#### Quake
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/quake`
+
+On kill, create a tremor at the enemy's position that deals damage to enemies within it. The tremor can be jumped over and pillared over. Additional levels increase the tremor damage.
+
+When equipped by mobs, their death creates a tremor instead.
+
+When placed on a pickaxe, this enchantment activates when you break a spawner, using the level on the pickaxe.
+
+---
+
+#### Soulfire
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/soulfire`
+
+Hitting an entity for the first time with any damage will create a projectile that attacks the nearest 4 entities after a short delay. Additional levels increase projectile damage. (Soulfire can reoccur on a mob after 15 seconds.) Soulfire cannot target players through blocks.
+
+When placed on a pickaxe, this enchantment activates when you begin to break a spawner, using the level on the pickaxe.
+
+---
+
+#### Starfall
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/starfall`
+
+Attacking an entity has a chance to create a meteor projectile that will land near the attacked entity. The meteor deals damage based the attacking weapon when it lands, and increases with enchantment level.
+
+When placed on a pickaxe, this enchantment activates when you begin to break a spawner, using the level on the pickaxe.
+
+---
+
+#### Storm
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/storm`
+
+Moving and attacking charges up Storm. When fully charged, your next attack will unleash a storm that deals damage based on your attacking weapon over time. The storm's duration will be increased by 1 second per level of Storm.
+
+When placed on a pickaxe, this enchantment charges when breaking spawners and moving, and will activate when fully charged.
+
+---
+
+#### Surge
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/surge`
+
+When you stop sprinting, fire a shockwave in front of where you are looking at, which hits close nearby mobs. The shockwave deals (2 * level) damage and knocks entities hit straight upwards.
+
+---
+
+#### Trailblazer
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/trailblazer`
+
+While you are sprinting, create a trail behind you that deals (1 * level) damage to any entity that stands within it. This damage is dealt every second.
+
+---
+
+#### Vengeance
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/vengeance`
+
+When you take direct damage, your next attack within 8 seconds deals an additiona (3 * level) damage.
+
+---
+
+### Passive Other Enchantments
+
+#### Reconstruction
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:passive/reconstruction`
+
+This item has a (5% * level) chance to regain 1 durability every 5 seconds.
+
+---
+
+#### Soulbound
+
+**Max Level:** 1
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:passive/reconstruction`
+
+When you die, this item reappears in your inventory when you respawn.
+
+---
+
+#### Spurs
+
+**Max Level:** 1
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:passive/spurs`
+
+While worn or held, break all nearby cobwebs and other hazardous plants near you.
+
+---
+
+### Tool Enchantments
+
+#### Drilling
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:tool/drilling`
+
+When you begin to break a block with this tool, it has a (5% * level) chance of being instantly destroyed. Then Drilling can be used again once you have broken a block.
+
+---
+
+#### Excavator
+
+**Max Level:** 1
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:tool/excavator`
+
+When you break an ore block or spawner with this tool, all neighboring identical blocks are also broken. The list of blocks that are affected by Excavator is defined by the tag `sensitive_to_excavator.json`.
+
+---
+
+#### Lightborn
+
+**Max Level:** 1
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:tool/lightborn`
+
+When you left click a block with this tool, place a torch from your inventory on the block clicked.
+
+---
+
+#### Multitool
+
+**Max Level:** 1
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:tool/multitool`
+
+This tool can break blocks from other tool categories at 75% effectiveness.
+
+---
+
+### General Weapon Damage Enchantments
+
+#### Chaotic
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/damage/general/chaotic`
+
+This weapon deals (0.5 to 2) extra damage for the first level, then (0.25 to 1) extra damage for every additional level.
+
+---
+
+#### Concentration
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/damage/general/concentration`
+
+This weapon deals (2 * level) extra damage if the attack is released at the precise time it is ready. (For melee weapons this is when your cooldown finishes, and for ranged weapons this is when the drawing animation finishes).
+
+---
+
+#### Duelist
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:weapon/damage/general/duelist`
+
+This weapon deals (2 * level) extra damage if the attack hits a humanoid entity.
+
+---
+
+#### First Strike
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/damage/general/first_strike`
+
+This weapon deals (2 * level) extra damage if it has not yet damaged this entity. This effect resets after 3 seconds.
+
+---
+
+#### Focus
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/damage/general/focus`
+
+Gain a stack of Focus for each enemy hit with this weapon, up to a max of 4. Gain (0.5 * level) extra damage per stack of Focus on Focus weapons.
+
+---
+
+#### Follow Up
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/damage/general/follow_up`
+
+This weapon deals (2 * level) extra damage if the mob was attacked in the last 3 seconds by a Follow Up weapon.
+
+---
+
+#### Hex Eater
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/damage/general/hex_eater`
+
+This weapon deals (2 * level) extra damage if the target has 2 or more debuffs or other negative conditions.
+
+---
+
+#### Hunter
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:weapon/damage/general/hunter`
+
+This weapon deals (2 * level) extra damage if the attack hits a non-humanoid entity.
+
+---
+
+### Melee Weapon Damage Enchantments
+
+#### Leverage
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:weapon/damage/melee/leverage`
+
+This weapon deals (2 * level) extra damage if the attack was a critical hit.
+
+---
+
+#### Rushdown
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:weapon/damage/melee/rushdown`
+
+This weapon deals (2 * level) extra damage if the attack was a sprint hit.
+
+---
+
+### Ranged Weapon Damage Enchantments
+
+#### Overcharge
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:weapon/damage/ranged/overcharge`
+
+This weapon deals (2 * level) extra damage if ranged weapon is drawn for an extra second.
+
+---
+
+#### Point Blank
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/damage/ranged/point_blank`
+
+This weapon deals (2 * level) extra damage if the target is within 8 blocks.
+
+---
+
+#### Sharpshot
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/damage/ranged/sharpshot`
+
+This weapon deals (2 * level) extra damage if the target is further than 12 blocks away.
+
+---
+
+### Unique Weapon General Enchantments
+
+#### Explosive
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/general/explosive`
+
+Attacks from this weapon create a small explosion where they occur. The explosion deals damage based off the weapon and based off the level of the enchantment. Additionally the size of the explosion increases per level of enchantment.
+
+---
+
+#### Pulling
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/general/pulling`
+
+Attacks from this weapon pull the target towards the user. The pull strength is equivalent to Knockback's push strength per level. [(3 * level) blocks]
+
+---
+
+#### Recoil
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/general/recoil`
+
+Attacks from this weapon knock the user back away from the direction they are looking. The strength of knockback is based on the level of enchantment, averaging at (1 * level) blocks of distance.
+
+The tag `recoil_block:1b` can be added to the item's custom data to allow a pickaxe or any tool to activate Recoil when you left click a block.
+
+---
+
+#### Repulsion
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/general/repulsion`
+
+When using a melee weapon or charging an ranged item, create a blast around you that deals damage based off your weapon's damage. The damage scales based on level.
+
+---
+
+### Unique Weapon Melee Enchantments
+
+#### Cleaving
+
+**Max Level:** 1
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/melee/cleaving`
+
+Attacks from this weapon deal damage in an area in front of the user. The damage dealt to other entities is 80% of the weapon's attack damage.
+
+When used by a mob, this will create a cleaving custom attack that replaces normal mob attack behavior. The damage of the attack is equal to the mob's attack damage attribute.
+
+---
+
+#### Lunging
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/melee/lunging`
+
+Holding right click with this melee weapon will charge a lunge. Releasing will launch the player in the direction they are looking, dealing 50% of the weapon's attack damage attribute to any mob they pass through. While lunging, players are immune to taking damage.
+
+The enchantment will launch the user (2 * level) blocks forward, approximately.
+
+Mobs will occasionally use this enchantment when far enough away from the player. They can be attacked during the lunge and will only deal contact damage.
+
+---
+
+#### Quick Strike
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/melee/quick_strike`
+
+When this weapon attacks and deals damage, this weapon gains instant attack speed for the next (1 * level) hits, for a max of 4 seconds. Then Quick Strike will be unactivatable for 10 seconds.
+
+---
+
+#### Riposte
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/melee/riposte`
+
+Holding right click with this melee weapon will block for up to 2 seconds. Blocking reduces damage taken by 40%, and reflects damage based on the melee weapon's attack damage attribute back at an attacker.
+
+Mobs will occasionally use this enchantment to block damage briefly after taking damage. This behavior can be modified with two tags:
+
+`ca.riposte_first_hit` - Riposte will always trigger after the first direct hit to this mob.
+`ca.riposte_half_health` - Riposte will always trigger when the mob has lost 50% of its Max Health.
+
+After using the enchantment this way once, mobs with these tags will lose the tag, and use the enchantment as normal.
+
+---
+
+#### Slamming
+
+**Max Level:** 1
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/melee/slamming`
+
+Critical Attacks from this weapon deal damage in an area around the target. The damage dealt to other entities is 80% of the weapon's attack damage.
+
+When used by a mob, this will create a slamming custom attack that replaces normal mob attack behavior. The damage of the attack is equal to the mob's attack damage attribute.
+
+---
+
+#### Throwable
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/melee/throwable`
+
+Holding right click with this melee weapon aims the weapon, after which releasing it will throw a copy of the weapon in the direction you are aiming. The weapon deals damage equal to its attack damage attribute or ranged damage attribute, whichever is higher. Throwable weapons will trigger applicable Ranged Enchantments on the weapon when thrown, and will not trigger applicable melee exclusive enchantments when thrown.
+
+When Throwable is combined with Loyalty, it will return to the player, dealing damage to entities on the return trip.
+
+Throwable has a cooldown of 11 seconds, reduced by (1 * level) seconds. The cooldown cannot be less than 1 second.
+
+Mobs will occasionally throw a Throwable item if provided one in their main hand.
+
+---
+
+#### Thrusting
+
+**Max Level:** 1
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/melee/thrusting`
+
+Sprint Attacks from this weapon deal damage in a narrow line in front of the user. The damage dealt to other entities is 80% of the weapon's attack damage.
+
+When used by a mob, this will create a thrusting custom attack that replaces normal mob attack behavior. The damage of the attack is equal to the mob's attack damage attribute.
+
+---
+
+### Unique Weapon Ranged Enchantments
+
+#### Barbed
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/barbed`
+
+Projectiles from this ranged weapon stick into enemies when hit. When projectiles are stuck, the victim takes (1 * level) damage every 2 blocks they move. Additional Projectiles deal half the damage of the first.
+
+---
+
+#### Collapse
+
+**Max Level:** 1
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/collapse`
+
+Projectiles from this ranged weapon that hit blocks will attempt to break them. By default, a block takes 3 seconds to break. The time is improved by Efficiency, and other tool based enchantments can apply. Spawners take twice the time to break as other blocks.
+
+---
+
+#### Correction
+
+**Max Level:** 1
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/correction`
+
+Projectiles from this ranged weapon will redirect towards mobs that are within 7 blocks of them.
+
+---
+
+#### Fleetfoot
+
+**Max Level:** 1
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/fleetfoot`
+
+When charging this ranged weapon, the user will dash in the direction they were moving.
+
+---
+
+#### Grappling
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/grappling`
+
+Projectiles from this ranged weapon will launcher the user towards them when they land. The launch power is based on the level of Grappling.
+
+---
+
+#### Ricochet
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/ricochet`
+
+Projectiles from this ranged weapon will bounce off blocks (1 * level) times.
+
+---
+
+#### Ripper
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/ripper`
+
+Projectiles from this ranged weapon stick into enemies when hit. When projectiles are stuck, the next melee attack will cause all projectiles to fall out, dealing (2 * level) damage. Additional projectiles deal half the damage of the first.
+
+---
+
+#### Shrapnel
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/shrapnel`
+
+Projectiles from this ranged weapon that hit enemies will burst into shrapnel. Shrapnel creates 3 hitscan bullets that fire in a cone behind the mob, dealing 50% of the weapon's total ranged damage. Each additional level of Shrapnel adds 2 more bullets, widening the cone.
+
+---
+
+### Other Enchantments
+
+#### Auto Charge
+
+**Max Level:** 1
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/auto_charge`
+
+This Crossbow or Consumable reloads automatically after 10 seconds.
+
+The following tags can be applied for additional control in the custom data component.
+`auto_charge_seconds` - Sets the number of seconds this item takes to reload.
+`auto_charge_arrows_per_reload` - Sets the number of arrows this Crossbow regains from Auto Charge (only works with Repeating)
+`auto_charge_uses_per_reload` - Sets the number of uses this consumable regains from Auto Charge (only works with Consumable Items)
+
+---
+
+#### Infinity
+
+**Max Level:** 1
+**Allowed On Mobs:** Yes - Crossbows Only
+**Enchant Id:** `minecraft:infinity`
+
+Additionally, including its standard behavior, Infinity will make any consumable item or block an infinite item.
+
+These are the following valid items:
+- Any Block
+- Any Food or Consumable Item
+- Snowballs, Eggs, Ender Pearls, Bottles of Enchanting
+- Potions, Splash Potions, Lingering Potions
+- Wind Charges
+- Ominous Bottles
+
+---
+
+#### Repeating
+
+**Max Level:** 50
+**Allowed On Mobs:** Yes - Crossbows Only
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/repeating`
+
+This Crossbow or Consumable can store extra arrows or charges, and uses them in succession before needing to reload or breaking.
+
+When on a Crossbow, reloading will add one arrow to the chamber every 0.25 seconds, up to (1 * level) additional arrows.
+Sneak Left Clicking the ground on a partially loaded Repeating Crossbow will load 1 arrow from your inventory into the crossbow.
+
+The following tags can be applied for additional control in the custom data component.
+`repeating_no_partial_reload:1b` - Disables Partial Reloading
+`repeating_load_tick_time` - Sets the number of ticks between arrow reloads on this crossbow - defaults to 5
+`repeating_arrows_per_reload` - Sets the number of arrows reloaded in a single click - defaults to 1
+`repeating_arrows_per_partial_reload` - Sets the number of arrows reloaded in a partial reload - defaults to 1
+
+---
+
+#### Scavenger
+
+**Max Level:** 1
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/scavenger`
+
+This Crossbow or Consumable reloads automatically after 1 kill.
+
+The following tags can be applied for additional control in the custom data component.
+`scavenger_kills` - Sets the number of kills this item takes to reload.
+`scavenger_arrows_per_reload` - Sets the number of arrows this Crossbow regains from Scavenger (only works with Repeating)
+`scavenger_uses_per_reload` - Sets the number of uses this consumable regains from Scavenger (only works with Consumable Items)
+
+---
