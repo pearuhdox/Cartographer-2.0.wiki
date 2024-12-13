@@ -1,3 +1,4 @@
+
 # Vanilla Changes
 
 ## Base Changes
@@ -87,9 +88,9 @@ Provides the wearer with [8% * level] projectile damage resistance. Like Protect
 
 ## Cartographer Custom Attributes
 
-Custom Attributes enchantments use a directory `vanilla` or `custom` depending on the attribute they modify. If they modify a vanilla attribute, they are in the vanilla directory. If they modify a custom attribute, they are in the custom directory.
+Custom Attributes enchantments use the directory `vanilla` or `custom` depending on the attribute they modify. If they modify a vanilla attribute, they are in the `vanilla` directory. If they modify a custom attribute, they are in the `custom` directory.
 
-All Custom Attributes Enchantments add attributes to the player. It is not recommended to use these enchantments in combination with items that directly modify items, and if you are not using them, to disable their appearance by modifying the tag files in Custom Attributes.
+All Custom Attributes Enchantments add attributes to the player. It is not recommended to use these enchantments in combination with items that directly modify attributes, and if you are not using these enchantments, to disable their appearance by modifying the tag files in Custom Attributes.
 
 ---
 
@@ -317,7 +318,7 @@ Provides the user with +1 Airdash Attribute.
 
 ## Cartographer Custom Statuses
 
-Custom Statuses enchantments use a directory `kill` or `passive` depending on their behavior. Effects that trigger on player kills are in the kill directory, whereas passive effects are in the passive directory.
+Custom Statuses enchantments use the directory `kill` or `passive` depending on their behavior. Effects that trigger on player kills are in the `kill` directory, whereas passive effects are in the `passive` directory.
 
 Kill enchantments will also trigger when the user breaks a spawner, if the enchantment is on the pickaxe used to destroy the spawner. Only the level on the pickaxe will be used for this application.
 
@@ -331,8 +332,7 @@ Kill enchantments will also trigger when the user breaks a spawner, if the encha
 
 When the user kills an entity, they gain +1 Barricade Custom Status for 15 seconds. The user can store up to (level) Barricade charges.
 
-*The gains 1 shield every kill that blocks the next instance of damage, and can store up to (level) shields.*
-
+*The user gains 1 shield every kill that blocks the next instance of damage, and can store up to (level) shields.*
 
 ---
 
@@ -396,7 +396,7 @@ The user passively gains a Nullifying Custom Status. The recharge time of this s
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_statuses:passive/regeneration`
 
-The user passively gains a Regenertation Custom Status. This heals them at a rate of 1 health per 5 seconds at level 1, reducing by 10% remaining time per level.
+The user passively gains a Regeneration Custom Status. This heals them at a rate of 1 health per 5 seconds at level 1, reducing by 10% remaining time per level.
 
 *The user heals over time 1 health every 5 seconds, quickened by additional levels.*
 
@@ -428,7 +428,7 @@ The effect will pause for 8 seconds if the user takes damage but has Absorption 
 
 ### Stealthiness
 
-**Max Level:** 10
+**Max Level:** 5
 **Allowed On Mobs:** No
 **Enchant Id:** `cartographer_custom_statuses:kill/stealthiness`
 
@@ -468,7 +468,7 @@ When you take direct damage, gain (2% * level) Movement Speed for 8 seconds, sta
 
 #### Bulwark
 
-**Max Level:** 10
+**Max Level:** 10 (Effective: 7)
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/bulwark`
 
@@ -520,7 +520,7 @@ When you take direct damage, gain (2% * level) Attack Damage for 8 seconds, stac
 
 #### Hardened
 
-**Max Level:** 10
+**Max Level:** 10 (Effective: 7)
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/hardened`
 
@@ -530,17 +530,17 @@ Receive (12% * level) enchantment resistance to damage if its type is identical 
 
 #### Inertia
 
-**Max Level:** 10
+**Max Level:** 10 (Effective: 7)
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/inertia`
 
-Gain Inertia Stacks from moving, sprinting, and attacking. When you take direct damage from a mob, consume Inertia Stacks to take (12% * level) reduced damage.Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+Gain Inertia Stacks from moving, sprinting, and attacking. When you take direct damage from a mob, consume Inertia Stacks to take (12% * level) reduced damage. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
 ---
 
 #### Poise
 
-**Max Level:** 10
+**Max Level:** 10 (Effective: 7)
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/poise`
 
