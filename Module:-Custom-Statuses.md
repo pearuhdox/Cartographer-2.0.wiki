@@ -78,7 +78,7 @@ Parameters:
 
 Event Call: `function carto_event:api/create_single_entity_event {event:"custom_statuses/armor_buff",duration:200,delay:000,parameters:{amount:10.0,tick_command:""},merge_behavior:"custom"}`
 
-Reduces the armor of the event target.
+Increases the armor of the event target.
 
 Parameters:
 - Amount: The amount of flat armor gained. (5.0 is 5 Armor)
