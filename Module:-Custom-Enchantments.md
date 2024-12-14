@@ -248,7 +248,7 @@ Precision will not affect bows or crossbows that are not using Custom Ranged Dam
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_attributes:custom/resonance`
 
-Provides the user with [10% * level] AoE Damage Attribute.
+Provides the user with [10% * level] AoE Damage Attribute, increasing the damage of all AoE effects in Cartographer.
 
 ---
 
