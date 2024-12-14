@@ -276,7 +276,7 @@ Provides the holder with [10% per level] Precise Hit Chance Attribute.
 
 ### Traveling
 
-**Max Level:** 10
+**Max Level:** 3
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_attributes:vanilla/traveling`
 
