@@ -1241,3 +1241,150 @@ The following tags can be applied for additional control in the custom data comp
 `scavenger_uses_per_reload` - Sets the number of uses this consumable regains from Scavenger (only works with Consumable Items)
 
 ---
+
+### Curses
+
+#### Clumsiness
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:curse/clumsiness`
+
+The user takes (1 * level) additional damage when falling. Additionally, the user cannot sneak on the edge of blocks without falling off.
+
+---
+
+#### Corruption
+
+**Max Level:** 2
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:curse/corruption`
+
+The item's enchantments are disabled when the user is suffering from a status condition. At level 2, all item stats are disabled instead.
+
+---
+
+#### Crippling
+
+**Max Level:** 2
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:curse/crippling`
+
+The item's enchantments are disabled for 4 seconds when the user takes direct damage from an entity. At level 2, all item stats are disabled instead.
+
+---
+
+#### Crumbling
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:curse/crumbling`
+
+The item has a 5% chance per level to lose 1 durability every 5 seconds. This effect stops when the item has less than 10% max durability.
+
+---
+
+#### Encumbering
+
+**Max Level:** 1
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:curse/encumbering`
+
+This melee weapon deals normal damage on critical hits.
+
+---
+
+#### Gluttony
+
+**Max Level:** 10
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:curse/gluttony`
+
+The item drains (1 * level) hunger/saturation from the user each time it is used. For tools, using is whenever durability is lost. For consumables, using is when the item is consumed.
+
+---
+
+#### Haunting
+
+**Max Level:** 1
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:curse/haunting`
+
+When the holder dies, the item drops on death as an entity that attacks players. The item can be retrieved by slaying the entity.
+
+Haunting has tags that alter the behavior of the enchantment. These can be added to its custom data:
+`haunt_vanish:1b` - When added to the item, the item receives Vanishing when it becomes an entity, and can no longer be retrieved.
+
+---
+
+#### Instability
+
+**Max Level:** 1
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:curse/instability`
+
+The damage type the wearer takes from direct entities is changed from their original types to Melee Damage, Projectile Damage, Explosion Damage, and then Fall Damage. When the wearer takes damage from an entity, Instability rotates the damage type to the next in the list, looping back around when at the end of it.
+
+*Instability specifically only affects other damage resistance enchantments or curses added in Cartographer or vanilla enchantments. It also will not interfere with environmental damage. As an example, Feather Falling will block mob damage if it is the current Instability damage type. Curse of Clumsiness will also increase the damage players take from that hit.*
+
+---
+
+#### Melee Fragility
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:curse/melee_fragility`
+
+When the wearer receives Melee damage, they will take (1 * level) Melee damage as a separate instance of damage, bypassing invulnerability frames.
+
+---
+
+#### Pride
+
+**Max Level:** 2
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:curse/pride`
+
+When the wearer is using more than 1 item with this Curse, both items will disable their enchantments. At level 2, both items will disable all stats instead.
+
+---
+
+#### Projectile Fragility
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:curse/projectile_fragility`
+
+When the wearer receives Projectile damage, they will take (1 * level) Projectile damage as a separate instance of damage, bypassing invulnerability frames.
+
+---
+
+#### Regret
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:curse/regret`
+
+The item deals an instance of (1 * level) damage a short time after it is used. For tools, using is whenever durability is lost. For consumables, using is when the item is consumed.
+
+---
+
+#### Shattering
+
+**Max Level:** 1
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_enchantments:curse/shattering`
+
+When the holder dies, the item loses 33% of its remaining durability.
+
+---
+
+#### Two Handed
+
+**Max Level:** 2
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:curse/two_handed`
+
+When the holder is holding an item with two handed and an item in their other hand slot, the Two Handed item will disable all of its enchantments. At level 2, all stats are disabled instead.
+
+---
