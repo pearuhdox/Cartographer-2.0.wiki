@@ -661,7 +661,29 @@ The following is an example of an item created with `apply_status` custom data (
 
 `/give @p stick[minecraft:custom_data={apply_status:{melee_hit:{self:[{duration:100,effect:"minecraft:strength",amplifier:1b,id:"vanilla_effect"},{duration:100,effect:"minecraft:haste",amplifier:1b,id:"vanilla_effect"}]}}}]`
 
-As a final note, mobs cannot utilize items with custom status data.
+
+## Custom Status Mobs
+Mobs can use a limited selection of status actions. In order for a mob to register the custom status, it must be given the following tags when it is spawned with said item. Mobs will not be able to use custom status items when they pick up an item.
+
+All mobs must have this tag to use statuses:
+`tag @s remove ca.has_custom_status`
+
+They must also have one of these depending on the item slot with the status inflict:
+`tag @s remove ca.status_slot_head`
+`tag @s remove ca.status_slot_body`
+`tag @s remove ca.status_slot_legs`
+`tag @s remove ca.status_slot_feet`
+`tag @s remove ca.status_slot_main`
+`tag @s remove ca.status_slot_offh`
+
+Mobs can use the following actions (their behavior and item syntax are detailed in the Actions section below):
+`melee_hit`
+`ranged_hit`
+`potion_throw`
+`passive`
+`attacked`
+
+---
 
 ## Custom Status Item Actions
 These are the following allowed actions that can be tracked to apply effects.
