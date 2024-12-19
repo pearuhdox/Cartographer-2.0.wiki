@@ -758,7 +758,7 @@ This item has a (5% * level) chance to regain 1 durability every 5 seconds.
 
 **Max Level:** 1
 **Allowed On Mobs:** No
-**Enchant Id:** `cartographer_custom_enchantments:passive/reconstruction`
+**Enchant Id:** `cartographer_custom_enchantments:passive/soulbound`
 
 When you die, this item reappears in your inventory when you respawn.
 
@@ -1103,6 +1103,16 @@ Projectiles from this ranged weapon stick into enemies when hit. When projectile
 
 ---
 
+#### Barrage
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/barrage`
+
+When this weapon creates a projectile, it creates an additional (1 * level) projectiles shortly after. The additional projectiles cannot be picked up and mimic the original projectile. They travel in identical path and direction to the original projectile.
+
+---
+
 #### Collapse
 
 **Max Level:** 1
@@ -1179,7 +1189,7 @@ Projectiles from this ranged weapon that hit enemies will burst into shrapnel. S
 
 **Max Level:** 1
 **Allowed On Mobs:** No
-**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/auto_charge`
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/other/auto_charge`
 
 This Crossbow or Consumable reloads automatically after 10 seconds.
 
@@ -1212,7 +1222,7 @@ These are the following valid items:
 
 **Max Level:** 50
 **Allowed On Mobs:** Yes - Crossbows Only
-**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/repeating`
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/other/repeating`
 
 This Crossbow or Consumable can store extra arrows or charges, and uses them in succession before needing to reload or breaking.
 
@@ -1231,7 +1241,7 @@ The following tags can be applied for additional control in the custom data comp
 
 **Max Level:** 1
 **Allowed On Mobs:** No
-**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/scavenger`
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/other/scavenger`
 
 This Crossbow or Consumable reloads automatically after 1 kill.
 
