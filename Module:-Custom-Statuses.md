@@ -671,20 +671,20 @@ All mobs must have this tag to use statuses:
 
 They must also have one of these depending on the item slot with the status inflict:
 
-`ca.status_slot_head
-ca.status_slot_body
-ca.status_slot_legs
-ca.status_slot_feet
-ca.status_slot_main
-ca.status_slot_offh`
+> ca.status_slot_head
+> ca.status_slot_body
+> ca.status_slot_legs
+> ca.status_slot_feet
+> ca.status_slot_main
+> ca.status_slot_offh
 
 Mobs can use the following actions (their behavior and item syntax are detailed in the Actions section below):
 
-`melee_hit
-ranged_hit
-potion_throw
-passive
-attacked`
+> melee_hit
+> ranged_hit
+> potion_throw
+> passive
+> attacked
 
 ---
 
