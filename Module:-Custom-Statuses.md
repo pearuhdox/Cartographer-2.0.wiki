@@ -666,22 +666,25 @@ The following is an example of an item created with `apply_status` custom data (
 Mobs can use a limited selection of status actions. In order for a mob to register the custom status, it must be given the following tags when it is spawned with said item. Mobs will not be able to use custom status items when they pick up an item.
 
 All mobs must have this tag to use statuses:
-`tag @s remove ca.has_custom_status`
+
+`ca.has_custom_status`
 
 They must also have one of these depending on the item slot with the status inflict:
-`tag @s remove ca.status_slot_head`
-`tag @s remove ca.status_slot_body`
-`tag @s remove ca.status_slot_legs`
-`tag @s remove ca.status_slot_feet`
-`tag @s remove ca.status_slot_main`
-`tag @s remove ca.status_slot_offh`
+
+`ca.status_slot_head
+ca.status_slot_body
+ca.status_slot_legs
+ca.status_slot_feet
+ca.status_slot_main
+ca.status_slot_offh`
 
 Mobs can use the following actions (their behavior and item syntax are detailed in the Actions section below):
-`melee_hit`
-`ranged_hit`
-`potion_throw`
-`passive`
-`attacked`
+
+`melee_hit
+ranged_hit
+potion_throw
+passive
+attacked`
 
 ---
 
