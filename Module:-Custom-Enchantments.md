@@ -738,7 +738,7 @@ While you are sprinting, create a trail behind you that deals (1 * level) damage
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/vengeance`
 
-When you take direct damage, your next attack within 8 seconds deals an additiona (3 * level) damage.
+When you take direct damage, your next attack within 8 seconds deals an additional (3 * level) damage.
 
 ---
 
