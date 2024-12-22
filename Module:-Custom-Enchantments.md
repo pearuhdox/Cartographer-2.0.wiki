@@ -1048,7 +1048,11 @@ Mobs will occasionally use this enchantment when far enough away from the player
 **Allowed On Mobs:** No
 **Enchant Id:** `cartographer_custom_enchantments:weapon/unique/melee/quick_strike`
 
-When this weapon attacks and deals damage, this weapon gains instant attack speed for the next (1 * level) hits, for a max of 4 seconds. Then Quick Strike will be unactivatable for 10 seconds.
+When this weapon attacks and deals damage, this weapon gains instant attack speed for the next (1 * level) hits.
+
+These hits can be used for up to (level + 1) seconds.
+
+When Quick Strike is used, it goes on cooldown for (level + 11) seconds, starting at the same time as the instant attack speed.
 
 ---
 
