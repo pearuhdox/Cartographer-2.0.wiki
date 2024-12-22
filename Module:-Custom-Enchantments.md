@@ -998,6 +998,24 @@ When using a melee weapon or charging an ranged item, create a blast around you 
 
 ### Unique Weapon Melee Enchantments
 
+#### Ambushing
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/melee/ambushing`
+
+Holding right click with this melee weapon will charge a teleport. Releasing will teleport the player in front of a mob that they are aiming at with a quick animation. The mob must be within 24 blocks to teleport, and must be actively aimed at.
+
+The enchantment will go on cooldown for [24 - (2 * level)] seconds when used.
+
+Mobs will occasionally use this enchantment when not close to the player. They will warp to their target with a short animation, dealing damage in an area around them when they arrive. The cooldown on mobs starts at 28 seconds base rather than 24.
+
+Additionally, the item can be given the following tags to modify its behavior:
+
+`ambushing_spawner:1b` Use this instead to aim at spawners, rather than mobs.
+
+---
+
 #### Cleaving
 
 **Max Level:** 1
