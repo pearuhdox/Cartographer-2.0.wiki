@@ -1349,6 +1349,16 @@ Haunting has tags that alter the behavior of the enchantment. These can be added
 
 ---
 
+#### Heaviness
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:curse/heaviness`
+
+Crossbows with Heaviness take (0.5 * level) additional seconds to load.
+
+---
+
 #### Instability
 
 **Max Level:** 1
@@ -1358,6 +1368,16 @@ Haunting has tags that alter the behavior of the enchantment. These can be added
 The damage type the wearer takes from direct entities is changed from their original types to Melee Damage, Projectile Damage, Explosion Damage, and then Fall Damage. When the wearer takes damage from an entity, Instability rotates the damage type to the next in the list, looping back around when at the end of it.
 
 *Instability specifically only affects other damage resistance enchantments or curses added in Cartographer or vanilla enchantments. It also will not interfere with environmental damage. As an example, Feather Falling will block mob damage if it is the current Instability damage type. Curse of Clumsiness will also increase the damage players take from that hit.*
+
+---
+
+#### Jamming
+
+**Max Level:** 1
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:curse/jamming`
+
+Crossbows with Jamming cannot be loaded without Auto Charge or Scavenger.
 
 ---
 
