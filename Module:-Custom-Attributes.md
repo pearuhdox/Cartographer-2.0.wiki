@@ -284,7 +284,7 @@ Mobs cannot utilize extra jumps.
 
 ## Airdash Count
 
-**Id:** 'extra_jump_count'
+**Id:** 'airdash_count'
 
 Controls the number of airdashes the player gets to make while airborne before touching the ground again. Every +1 of the attribute will add 1 additional airdash, with decimals being rounded down to the nearest whole number. The number of airdashes can never be below 0. Airdashes are activated by pressing the Sprint button while airborne, and will propel the player forward rather than upwards.
 
