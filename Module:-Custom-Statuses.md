@@ -636,7 +636,11 @@ will be inflicted on the target of an action (target), or the user of the item (
 - `<status_name>` The name of the status to be applied.
 - `<conditions>` A list of additional parameters that must be true for this specific effect to activate.
 
-Some statuses and actions have additional parameters that must be specified. More detail will be provided on the specific status's information call. Many status effects that deal damage to enemies are not supported on players, and may have unintentional behavior when being used in that way.
+In order for these effects to be checked on players, the item must have the "**Coating**" enchantment, added by Custom Statuses. A book for it can be found in the creative menu. If the item does not have Coating, the item will not be tracked for potential effects on players.
+
+**_The item will not be checked for Custom Statuses without this Enchantment._**
+
+Some statuses and actions have additional parameters that must be specified. More detail will be provided on the specific status's information call. Many status effects can work on players, but may have unintentional behavior when being used in that way.
 
 The following status effects can be used on players.
 Note that any effects that are not Vanilla Effect or Stealth (Player) will not display a remaining duration to the player:
@@ -925,8 +929,6 @@ When the target is the correct type, the effect will apply.
 ## Custom Status Item Effects
 
 These are all the valid effects that can be placed into a target or self array for an action.
-
-In order for these effects to be checked on players, the item must have the "Coating" enchantment, added by Custom Statuses. A book for it can be found in the creative menu. If the item does not have Coating, the item will not be tracked for potential effects on players.
 
 ### Vanilla Effect
 
