@@ -824,6 +824,160 @@ Data Example: `{apply_status:{potion_throw:{target:[{id:"wither",duration:100,am
 
 ---
 
+### Surge
+Data Form: `surge`
+
+An action that activates when the Surge enchantment from Custom Enchantments deals damage.
+
+Data Example: `{apply_status:{surge:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+### Deadeye
+Data Form: `deadeye`
+
+An action that activates when the Deadeye enchantment from Custom Enchantments deals damage.
+
+Data Example: `{apply_status:{deadeye:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+### Trailblazer
+Data Form: `trailblazer`
+
+An action that activates when the Trailblazer enchantment from Custom Enchantments deals damage.
+
+Data Example: `{apply_status:{trailblazer:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+### Starfall
+Data Form: `starfall`
+
+An action that activates when the Starfall enchantment from Custom Enchantments deals damage.
+
+Data Example: `{apply_status:{starfall:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+### Orbit
+Data Form: `orbit`
+
+An action that activates when the Orbit enchantment from Custom Enchantments deals damage.
+
+Data Example: `{apply_status:{orbit:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+### Storm
+Data Form: `storm`
+
+An action that activates when the Storm enchantment from Custom Enchantments deals damage.
+
+Data Example: `{apply_status:{storm:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+### Induction
+Data Form: `induction`
+
+An action that activates when the Induction enchantment from Custom Enchantments deals damage.
+
+Data Example: `{apply_status:{induction:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+### Eruption
+Data Form: `eruption`
+
+An action that activates when the Eruption enchantment from Custom Enchantments deals damage.
+
+Data Example: `{apply_status:{eruption:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+### Soulfire
+Data Form: `soulfire`
+
+An action that activates when the Soulfire enchantment from Custom Enchantments deals damage.
+
+Data Example: `{apply_status:{soulfire:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+
+### Quake
+Data Form: `quake`
+
+An action that activates when the Quake enchantment from Custom Enchantments deals damage.
+
+Data Example: `{apply_status:{quake:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+### Aberration
+Data Form: `aberration`
+
+An action that activates when the Aberration enchantment from Custom Enchantments deals damage.
+
+Data Example: `{apply_status:{aberration:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+### Thorns
+Data Form: `thorns`
+
+An action that activates when the Thorns enchantment from Custom Enchantments deals damage.
+
+Data Example: `{apply_status:{thorns:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+### Repulsion
+Data Form: `repulsion`
+
+An action that activates when the Repulsion enchantment from Custom Enchantments deals damage.
+
+Data Example: `{apply_status:{repulsion:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+### Explosive
+Data Form: `explosive`
+
+An action that activates when the Explosive enchantment from Custom Enchantments deals damage.
+
+Data Example: `{apply_status:{explosive:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+### Lunging
+Data Form: `lunging`
+
+An action that activates when the Lunging enchantment from Custom Enchantments deals damage. The "self" condition activates when the user lunges.
+
+Data Example: `{apply_status:{lunging:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+### Ambushing
+Data Form: `ambushing`
+
+An action that activates when the Ambushing enchantment from Custom Enchantments deals damage. The "self" condition activates when the user ambushes. The "target" condition activates on the targeted mob and all mobs knocked away by Ambushing.
+
+Data Example: `{apply_status:{ambushing:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
+### Riposte
+Data Form: `riposte`
+
+An action that activates when the Riposte enchantment from Custom Enchantments deals damage.
+
+Data Example: `{apply_status:{riposte:{self:[{id:"wither",duration:100,amplifier:0b}],target:[{id:"wither",duration:100,amplifier:0b}]}}}`
+
+---
+
 ## Custom Status Item Conditions
 
 Conditions are additional parameters that can be placed on an individual effect to prevent them from happening. Conditions are `AND` conditional, e.g. that all conditions must be true for an effect to apply.
