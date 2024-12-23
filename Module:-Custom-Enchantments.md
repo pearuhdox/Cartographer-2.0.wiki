@@ -552,7 +552,7 @@ Receive (12% * level) enchantment resistance if you have not taken a direct atta
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/steadfast`
 
-Receive (12% * level) enchantment resistance if you are below 50% of your Max Health. Receive (6% * level) enchantment resistance if you have not taken a direct attack within the last 1.5 seconds. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+Receive (12% * level) enchantment resistance if you are below 50% of your Max Health. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
 ---
 
