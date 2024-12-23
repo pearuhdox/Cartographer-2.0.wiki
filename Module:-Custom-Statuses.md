@@ -926,6 +926,8 @@ When the target is the correct type, the effect will apply.
 
 These are all the valid effects that can be placed into a target or self array for an action.
 
+In order for these effects to be checked on players, the item must have the "Coating" enchantment, added by Custom Statuses. A book for it can be found in the creative menu. If the item does not have Coating, the item will not be tracked for potential effects on players.
+
 ### Vanilla Effect
 
 **Syntax:** `{duration:100,effect:"minecraft:strength",amplifier:1b,id:"vanilla_effect"}`
