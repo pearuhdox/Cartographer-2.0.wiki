@@ -792,7 +792,7 @@ When you begin to break a block with this tool, it has a (5% * level) chance of 
 **Allowed On Mobs:** No
 **Enchant Id:** `cartographer_custom_enchantments:tool/excavator`
 
-When you break an ore block or spawner with this tool, all neighboring identical blocks are also broken. The list of blocks that are affected by Excavator is defined by the tag `sensitive_to_excavator.json`.
+When you break an ore block or spawner with this tool, all neighboring identical blocks are also broken. The list of blocks that are affected by Excavator is defined by the tag `sensitive_to_excavator.json`. When given to a mob, it will instead break blocks in a 3x3x3, aiming the breaking at a target player within 6 blocks.
 
 ---
 
