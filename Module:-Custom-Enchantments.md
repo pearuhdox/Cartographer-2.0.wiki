@@ -1099,6 +1099,10 @@ Throwable has a cooldown of 11 seconds, reduced by (1 * level) seconds. The cool
 
 Mobs will occasionally throw a Throwable item if provided one in their main hand.
 
+Throwable has the following custom data tags:
+
+`throwable_item_model` - formatted like a vanilla item model component. This is the item model that will displayed on the thrown projectile. Otherwise it defaults to the base item model.
+
 ---
 
 #### Thrusting
