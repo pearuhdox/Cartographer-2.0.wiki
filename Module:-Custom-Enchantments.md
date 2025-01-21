@@ -76,11 +76,11 @@ Provides the wearer with [8% * level] melee damage resistance. Like Protection, 
 
 ---
 
-### Projectile Protection
+### Ranged Protection
 
 **Max Level:** 10
 **Allowed On Mobs:** Yes
-**Enchant Id:** `cartographer_enchantment_rework:projectile_protection`
+**Enchant Id:** `cartographer_enchantment_rework:ranged_protection`
 
 Provides the wearer with [8% * level] projectile damage resistance. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
@@ -410,7 +410,7 @@ The user passively gains an Absorption Custom Status when out of combat. This st
 
 The effect will pause for 8 seconds if the user takes damage but has Absorption remaining, and will pause for 16 seconds if the user exhausts all of their Absorption.
 
-*The user will generate an Absorption Shield while out of combat, the potency of which improves per level. The effect pauses when damage is taken.*
+*The user will generate an Absorption when they have not recently taken damage, the potency of which improves per level. The effect pauses when damage is taken.*
 
 ---
 
@@ -484,6 +484,16 @@ After taking damage from a mob, you have a (3% * level) chance to create a devic
 
 After triggering, Diversion will be placed on a soft cooldown for the next 10 hits before it can apply again.
 
+When placed on a hostile mob, instead this enchant has a 25% chance per time they are attacked to release (level) clones of the entity. These clones disappear after 10 seconds and spawn with half the HP stat of the original entity, but are otherwise identical.
+
+This behavior can be modified with two tags:
+
+`ca.diversion_first_hit` - Diversion will always trigger after the first direct hit to this mob.
+
+`ca.diversion_half_health` - Diversion will always trigger when the mob has lost 50% of its Max Health.
+
+After using the enchantment this way once, mobs with these tags will lose the tag, and use the enchantment as normal.
+
 ---
 
 #### Ethereal
@@ -492,7 +502,7 @@ After triggering, Diversion will be placed on a soft cooldown for the next 10 hi
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/ethereal`
 
-After taking damage from a mob, you gain an additional (3 * level) ticks of invulnerability frames.
+After taking damage from an entity, the user gains an additional (3 * level) ticks of invulnerability frames.
 
 ---
 
@@ -522,7 +532,7 @@ Receive (12% * level) enchantment resistance to damage if its type is identical 
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/inertia`
 
-Gain Inertia Stacks from moving, sprinting, and attacking. When you take direct damage from a mob, consume Inertia Stacks to take (12% * level) reduced damage. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+Gain Inertia Stacks from moving, sprinting, and attacking. When the user take direct damage from an entity, consume Inertia Stacks to take (12% * level) reduced damage. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
 ---
 
@@ -602,6 +612,8 @@ When placed on a pickaxe, this enchantment activates when you break a spawner, u
 
 While sprinting, fire projectiles at nearby entities. A projectile is fired every half second dealing (2 * level) damage. The same mob cannot be targeted by Deadeye for 1.5 seconds after being targeted.
 
+When worn by a mob, Deadeye fires arrows at proportional damage strength instead at the nearest player. Mobs have a chance every second to start "sprinting" for a short time, which activates Deadeye.
+
 ---
 
 #### Eruption
@@ -610,7 +622,7 @@ While sprinting, fire projectiles at nearby entities. A projectile is fired ever
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/eruption`
 
-Hitting an entity for the first time with any damage will create an explosion centered on that enemy. Additional levels increase explosion damage. (Eruption can reoccur on a mob after 15 seconds.) Eruption cannot damage players through blocks.
+Hitting an entity for the first time with any damage will create an explosion centered on that entity. Additional levels increase explosion damage. (Eruption can reoccur on a mob after 15 seconds.) Eruption cannot damage players through blocks.
 
 When placed on a pickaxe, this enchantment activates when you begin to break a spawner, using the level on the pickaxe.
 
@@ -622,7 +634,9 @@ When placed on a pickaxe, this enchantment activates when you begin to break a s
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/gravity`
 
-Hitting an entity while falling deals an additional +2 damage to the entity and knocks all other entities away from the primary target.
+Hitting an entity while falling (not flying) deals an additional +2 damage to the entity and knocks all other entities away from the primary target.
+
+Mobs retain the bonus for 1.5 seconds after landing from their fall, in which they can inflict the bonus damage.
 
 ---
 
@@ -682,7 +696,9 @@ When placed on a pickaxe, this enchantment activates when you break a spawner, u
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/soulfire`
 
-Hitting an entity for the first time with any damage will create a projectile that attacks the nearest 4 entities after a short delay. Additional levels increase projectile damage. (Soulfire can reoccur on a mob after 15 seconds.) Soulfire cannot target players through blocks.
+Hitting an entity for the first time with any damage will create a wisp that attacks the nearest 4 entities after a short delay. Additional levels increase projectile damage. (Soulfire can reoccur on a mob after 15 seconds.) Soulfire cannot target players through blocks.
+
+When equipped by mobs, Soulfire wisps will instead launch Blaze fireballs at nearby players. The number of fireballs launched is (2 + level).
 
 When placed on a pickaxe, this enchantment activates when you begin to break a spawner, using the level on the pickaxe.
 
@@ -718,7 +734,9 @@ When placed on a pickaxe, this enchantment charges when breaking spawners and mo
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/surge`
 
-When you stop sprinting, fire a shockwave in front of where you are looking at, which hits close nearby mobs. The shockwave deals (2 * level) damage and knocks entities hit straight upwards.
+When you stop sprinting, fire a shockwave in front of where you are looking at, which hits close nearby entities. The shockwave deals (2 * level) damage and knocks entities hit straight upwards.
+
+Mobs have a chance every second to start "sprinting" for a short time, which activates Surge.
 
 ---
 
@@ -729,6 +747,8 @@ When you stop sprinting, fire a shockwave in front of where you are looking at, 
 **Enchant Id:** `cartographer_custom_enchantments:passive/trailblazer`
 
 While you are sprinting, create a trail behind you that deals (1 * level) damage to any entity that stands within it. This damage is dealt every second.
+
+Mobs have a chance every second to start "sprinting" for a short time, which activates Trailblazer.
 
 ---
 
@@ -836,6 +856,8 @@ This weapon deals (0.5 to 2) extra damage for the first level, then (0.25 to 1) 
 
 This weapon deals (2 * level) extra damage if the attack is released at the precise time it is ready. (For melee weapons this is when your cooldown finishes, and for ranged weapons this is when the drawing animation finishes).
 
+This enchantment does not work on mobs.
+
 ---
 
 #### Duelist
@@ -874,7 +896,7 @@ Gain a stack of Focus for each enemy hit with this weapon, up to a max of 4. Gai
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:weapon/damage/general/follow_up`
 
-This weapon deals (2 * level) extra damage if the mob was attacked in the last 3 seconds by a Follow Up weapon.
+This weapon deals (2 * level) extra damage if the entity was attacked in the last 3 seconds by a Follow Up weapon.
 
 ---
 
@@ -992,7 +1014,9 @@ The tag `recoil_block:1b` can be added to the item's custom data to allow a pick
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:weapon/unique/general/repulsion`
 
-When using a melee weapon or charging an ranged item, create a blast around you that deals damage based off your weapon's damage. The damage scales based on level.
+When using a melee weapon or charging an ranged item, create a blast around you that deals (2 * level) damage.
+
+This also activates when using any enchant that charges/channels the item, such as Riposte.
 
 ---
 
@@ -1067,6 +1091,7 @@ Holding right click with this melee weapon will block for up to 2 seconds. Block
 Mobs will occasionally use this enchantment to block damage briefly after taking damage. This behavior can be modified with two tags:
 
 `ca.riposte_first_hit` - Riposte will always trigger after the first direct hit to this mob.
+
 `ca.riposte_half_health` - Riposte will always trigger when the mob has lost 50% of its Max Health.
 
 After using the enchantment this way once, mobs with these tags will lose the tag, and use the enchantment as normal.
@@ -1155,7 +1180,7 @@ Projectiles from this ranged weapon that hit blocks will attempt to break them. 
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/correction`
 
-Projectiles from this ranged weapon will redirect towards mobs that are within 7 blocks of them.
+Projectiles from this ranged weapon will redirect towards entities that are within 7 blocks of them. From a player, projectiles auto direct towards hostile mobs. From a hostile mob, projectiles auto direct towards players.
 
 ---
 
@@ -1166,6 +1191,10 @@ Projectiles from this ranged weapon will redirect towards mobs that are within 7
 **Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/fleetfoot`
 
 When charging this ranged weapon, the user will dash in the direction they were moving.
+
+This also activates when using any enchant that charges/channels the item, such as Riposte.
+
+When on mobs, the mob will dash in the direction it is moving every 5 seconds.
 
 ---
 
@@ -1205,7 +1234,7 @@ Projectiles from this ranged weapon stick into enemies when hit. When projectile
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/shrapnel`
 
-Projectiles from this ranged weapon that hit enemies will burst into shrapnel. Shrapnel creates 3 hitscan bullets that fire in a cone behind the mob, dealing 50% of the weapon's total ranged damage. Each additional level of Shrapnel adds 2 more bullets, widening the cone.
+Projectiles from this ranged weapon that hit enemies will burst into shrapnel. Shrapnel creates 3 hitscan bullets that fire in a cone behind the entity, dealing 50% of the weapon's total ranged damage. Each additional level of Shrapnel adds 2 more bullets, widening the cone.
 
 ---
 
@@ -1220,8 +1249,11 @@ Projectiles from this ranged weapon that hit enemies will burst into shrapnel. S
 This Crossbow or Consumable reloads automatically after 10 seconds.
 
 The following tags can be applied for additional control in the custom data component.
+
 `auto_charge_seconds` - Sets the number of seconds this item takes to reload.
+
 `auto_charge_arrows_per_reload` - Sets the number of arrows this Crossbow regains from Auto Charge (only works with Repeating)
+
 `auto_charge_uses_per_reload` - Sets the number of uses this consumable regains from Auto Charge (only works with Consumable Items)
 
 ---
@@ -1256,10 +1288,15 @@ When on a Crossbow, reloading will add one arrow to the chamber every 0.25 secon
 Sneak Left Clicking the ground on a partially loaded Repeating Crossbow will load 1 arrow from your inventory into the crossbow.
 
 The following tags can be applied for additional control in the custom data component.
+
 `repeating_no_partial_reload:1b` - Disables Partial Reloading
+
 `repeating_load_tick_time` - Sets the number of ticks between arrow reloads on this crossbow - defaults to 5
+
 `repeating_arrows_per_reload` - Sets the number of arrows reloaded in a single click - defaults to 1
+
 `repeating_arrows_per_partial_reload` - Sets the number of arrows reloaded in a partial reload - defaults to 1
+
 
 ---
 
@@ -1272,9 +1309,13 @@ The following tags can be applied for additional control in the custom data comp
 This Crossbow or Consumable reloads automatically after 1 kill.
 
 The following tags can be applied for additional control in the custom data component.
+
 `scavenger_kills` - Sets the number of kills this item takes to reload.
+
 `scavenger_arrows_per_reload` - Sets the number of arrows this Crossbow regains from Scavenger (only works with Repeating)
+
 `scavenger_uses_per_reload` - Sets the number of uses this consumable regains from Scavenger (only works with Consumable Items)
+
 
 ---
 
@@ -1349,6 +1390,7 @@ The item drains (1 * level) hunger/saturation from the user each time it is used
 When the holder dies, the item drops on death as an entity that attacks players. The item can be retrieved by slaying the entity.
 
 Haunting has tags that alter the behavior of the enchantment. These can be added to its custom data:
+
 `haunt_vanish:1b` - When added to the item, the item receives Vanishing when it becomes an entity, and can no longer be retrieved.
 
 ---
@@ -1422,6 +1464,8 @@ When the wearer receives Projectile damage, they will take (1 * level) Projectil
 **Enchant Id:** `cartographer_custom_enchantments:curse/regret`
 
 The item deals an instance of (1 * level) damage a short time after it is used. For tools, using is whenever durability is lost. For consumables, using is when the item is consumed.
+
+This enchantment does not work on mobs.
 
 ---
 
