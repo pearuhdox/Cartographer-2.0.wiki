@@ -182,25 +182,25 @@ When negative, instead this healing is reduced from each healing event, reducing
 
 ---
 
-## Precise Hit Chance
+## Lucky Hit Chance
 
-**Id:** 'precise_hit_chance'
+**Id:** 'lucky_hit_chance'
 
-Controls the chance of which any direct attack from the user is a "precise hit" dealing additional damage. By default with no Precise Hit Damage attribute specified, a precise hit will deal 25% additional melee/ranged damage (based on the source of damage). Ranged weapons that are not using ranged damage cannot utilize Precise Hit. The chance of this occuring is slightly reduced on ranged attacks. Flat Values and Percentages will add to this chance at an equal level. Values above 100% will make the reduced chance on alternate types of attacks less impactful.
+Controls the chance of which any direct attack from the user is a "lucky hit" dealing additional damage. By default with no Lucky Hit Damage attribute specified, a lucky hit will deal 25% additional melee/ranged damage (based on the source of damage). Ranged weapons that are not using ranged damage cannot utilize Lucky Hit. The chance of this occuring is slightly reduced on ranged attacks. Flat Values and Percentages will add to this chance at an equal level. Values above 100% will make the reduced chance on alternate types of attacks less impactful.
 
 ---
 
-## Precise Hit Damage
+## Lucky Hit Damage
 
-**Id:** 'precise_hit_damage'
+**Id:** 'lucky_hit_damage'
 
-Controls the damage of any precise hit. Any flat damage added is in addition to the 25% of the original hit. Any percentage damage is scaled off the 25% + the flat as an additive multiplier. Damage Formula is: ([(Base Damage * 0.25) + Flat Value] * [1 + Percentage Value])
+Controls the damage of any lucky hit. Any flat damage added is in addition to the 25% of the original hit. Any percentage damage is scaled off the 25% + the flat as an additive multiplier. Damage Formula is: ([(Base Damage * 0.25) + Flat Value] * [1 + Percentage Value])
 
 ---
 
 ## Chaining Hit Chance
 
-**Id:** 'chaining_chance'
+**Id:** 'chaining_hit_chance'
 
 Controls the chance of which any direct attack from the user is a "chaining attack" spreading its damage to another nearby target. With no other relevant attributes specified, the attack will chain to 1 nearby enemy (nearby is 8 blocks, increased by AoE Size) and deal 25% of the original hit as the same damage type. The chance of this occuring is slightly reduced on ranged attacks. Flat Values and Percentages will add to this chance at an equal level. Values above 100% will make the reduced chance on alternate types of attacks less impactful.
 
@@ -210,7 +210,7 @@ As a note, mobs cannot use Chaining Hits.
 
 ## Chaining Hit Damage
 
-**Id:** 'chaining_damage'
+**Id:** 'chaining_hit_damage'
 
 Controls the damage of a user's "chaining attacks". Any flat damage added is in addition to the 25% of the original hit. Any percentage damage is scaled off the 25% + the flat as an additive multiplier. Damage Formula is: ([(Base Damage * 0.25) + Flat Value] * [1 + Percentage Value])
 
@@ -218,7 +218,7 @@ Controls the damage of a user's "chaining attacks". Any flat damage added is in 
 
 ## Chaining Hit Amount
 
-**Id:** 'chaining_amount'
+**Id:** 'chaining_hit_amount'
 
 Controls the chain count of a user's "chaining attacks". Any additional +1 value to this attribute will increase the chained entity count by 1. Percentage values will increase the chained hit count, but decimal values will always be rounded down to the nearest whole number.
 
@@ -226,7 +226,7 @@ Controls the chain count of a user's "chaining attacks". Any additional +1 value
 
 ## Restrike Hit Chance
 
-**Id:** 'restrike_chance'
+**Id:** 'restrike_hit_chance'
 
 Controls the chance of which any direct attack from the user is a "restrike attack" repeating echoes of its damage rapidly on the target. With no other relevant attributes specified, the attack will restrike one time and deal 25% of the original hit as the same damage type. The repeat hit will occur 7 ticks after the original hit, and Restrike damage bypasses invulnerability frames unless they are provided by Enchantments such as Ethereal. The chance of this occuring is slightly reduced on ranged attacks. Flat Values and Percentages will add to this chance at an equal level. Values above 100% will make the reduced chance on alternate types of attacks less impactful.
 
@@ -234,7 +234,7 @@ Controls the chance of which any direct attack from the user is a "restrike atta
 
 ## Restrike Hit Damage
 
-**Id:** 'restrike_damage'
+**Id:** 'restrike_hit_damage'
 
 Controls the damage of a user's "restrike attacks". Any flat damage added is in addition to the 25% of the original hit. Any percentage damage is scaled off the 25% + the flat as an additive multiplier. Damage Formula is: ([(Base Damage * 0.25) + Flat Value] * [1 + Percentage Value]) All Restrike Hits gain this damage bonus.
 
@@ -242,7 +242,7 @@ Controls the damage of a user's "restrike attacks". Any flat damage added is in 
 
 ## Restrike Hit Amount
 
-**Id:** 'restrike_amount'
+**Id:** 'restrike_hit_amount'
 
 Controls the restrike count of a user's "restrike attacks". Any additional +1 value to this attribute will increase the number of repeat hits by 1. Percentage values will increase the repeat hit count, but decimal values will always be rounded down to the nearest whole number.
 
@@ -250,7 +250,7 @@ Controls the restrike count of a user's "restrike attacks". Any additional +1 va
 
 ## Restrike Hit Rate
 
-**Id:** 'restrike_rate'
+**Id:** 'restrike_hit_rate'
 
 Controls the time between a user's "restrike attacks". The value of this attribute will be added to the time between repeat hits of a restrike attack, whether positive or negative. Percentage values will increase/decrease the time but decimal values will always be rounded down to the nearest whole number. Additionally, the time between repeat hits can never be less than 1 tick.
 
