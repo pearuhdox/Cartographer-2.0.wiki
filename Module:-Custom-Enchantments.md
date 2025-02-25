@@ -1150,7 +1150,7 @@ When used by a mob, this will create a thrusting custom attack that replaces nor
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/barbed`
 
-Projectiles from this ranged weapon stick into enemies when hit. When projectiles are stuck, the victim takes (1 * level) damage every 2 blocks they move. Additional Projectiles deal half the damage of the first.
+Projectiles from this ranged weapon stick into enemies when hit. When projectiles are stuck, the victim takes (1 * level) damage every 2 blocks they move. Additional projectiles give 50% of the moving damage of the first. Melee attacks knock out 1 projectile per hit.
 
 ---
 
@@ -1224,7 +1224,7 @@ Projectiles from this ranged weapon will bounce off blocks (1 * level) times.
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/ripper`
 
-Projectiles from this ranged weapon stick into enemies when hit. When projectiles are stuck, the next melee attack will cause all projectiles to fall out, dealing (2 * level) damage. Additional projectiles deal half the damage of the first.
+Projectiles from this ranged weapon stick into enemies when hit. Melee attacks deal an extra (2 * level) damage per projectile, knocking out 1 projectile per hit. Additional projectiles give 50% of the melee damage of the first.
 
 ---
 
