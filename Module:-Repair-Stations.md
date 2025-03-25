@@ -69,7 +69,9 @@ Some of these are abbreviated names for their resources:
 - shulker -> Shulker Shell
 
 # Repair Anvils
-Repair Station changes the functionality of vanilla anvils. When an anvil is right clicked, instead of bringing up its normal GUI, it instead brings up 6 buttons on the top of the anvil that can be left clicked. Left Clicking an option will break the anvil and fully repair the item in that slot of the player. This is a bonus repair (meaning repair costs are not increased) and it is portable, as the anvil can be picked up and taken with the player. Additionally, swapping the item slot of an item in the inventory with an anvil will consume one anvil from the stack and repair the item.
+Repair Anvils are a new item added in the dev box of Cartographer Repair Stations. These anvils cannot be placed and do not stack with other anvils. When a Repair Anvil is placed in the slot of another damaged item in your inventory, one Repair Anvil will be consumed and the item will be restored to full durability. This does not cost any resources besides the one Repair Anvil.
+
+Vanilla Anvils work as normal in Cartographer v2.
 
 # Modified Vanilla Crafting Recipes
 Repair Stations modifies the crafting recipe of Chain blocks to make Chains cost 3 Iron Nuggets instead of 1 Iron Ingot and 2 Iron Nuggets. This is so they can serve as the repair station material for Chainmail armor without costing more to repair than traditional Iron Armor.
