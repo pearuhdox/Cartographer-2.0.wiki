@@ -48,25 +48,20 @@ Repairing Runes grant a 10% chance for a Bonus Repair. (This means that the Repa
 Absorbent Amethysts grant a one time +5% Max Durability to the item. This happens the first time the item is repaired by a Repair Station affected by Amethysts. If more Amethysts are later added to the station, the item will NOT gain any additional durability, it will retain the first modified maximum it has.
 
 # Custom Repair Recipes
-An item can be given a custom repair material to be repaired with in the repair station. This can be done in the minecraft:custom_data component with the custom_repair field.
+An item can be given a custom repair material to be repaired with in the repair station. This can be done in the minecraft:custom_data component with the custom_repairable field.
 
-An example of a give command with this field is detailed here: `/give @s golden_sword[minecraft:custom_data={custom_repair:{material:"diamond",amount:2}}]`
+An example of a give command with this field is detailed here: 
+`/give @s golden_sword[minecraft:custom_data={custom_repairable:{item:"minecraft:diamond",count:2}}]`
 
-`material` is the material used to repair. `amount` is the amount of material cost per item.
+`/give @s golden_sword[minecraft:custom_data={custom_repairable:{tag:"#minecraft:planks",visual:"minecraft:oak_planks",count:4}}]`
 
-The following materials can be used as materials: `wooden`, `stone`, `golden`, `iron`, `diamond`, `netherite`, `leather`, `chain`, `turtle_scute`, `armadillo_scute`, `membrane`, `string`, `quartz`, `redstone`, `amethyst`, `copper`, `emerald`, `warped`, `carrot`, `prismarine`, `breeze_rod`, `ink`, `ender`, `gunpowder`, `glowstone`, `blaze_powder`, `blaze_rod`, `slime`, `magma`, `star`, `echo`, `shulker`.
+`item` is the material used to repair. `count` is the amount of material cost per full repair.
 
-Some of these are abbreviated names for their resources:
-- membrane -> Phantom Membrane
-- warped -> Warped Fungus
-- ink -> Ink Sacs
-- ender -> Ender Pearl
-- glowstone -> Glowstone Dust
-- slime -> Slimeball
-- magma -> Magma Cream
-- star -> Nether Star
-- echo -> Echo Shard
-- shulker -> Shulker Shell
+Alternatively:
+
+`tag` is the item tag that is used to repair
+`visual` must be supplied when a tag is specified. This is an item that will be stated as the repair cost. (The actual items that will be consumed are in the tag specified above)
+
 
 # Repair Anvils
 Repair Anvils are a new item added in the dev box of Cartographer Repair Stations. These anvils cannot be placed and do not stack with other anvils. When a Repair Anvil is placed in the slot of another damaged item in your inventory, one Repair Anvil will be consumed and the item will be restored to full durability. This does not cost any resources besides the one Repair Anvil.
