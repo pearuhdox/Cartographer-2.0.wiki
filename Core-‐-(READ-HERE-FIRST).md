@@ -19,7 +19,7 @@ It is important to note that no module in Cartographer will work properly withou
 
 # Library Information
 Cartographer runs Gibbsly's LTOS library, which replaces all the loot tables for blocks and entities with identical ones that drop a marker item to detect if an entity was killed or block was broken. While using Cartographer, remove all added replacements to vanilla loot tables and modify these Cartographer ones directly. These can be found within Cartographer's Core datapack, in the minecraft datapack section. Additionally, refer to Gibbsly's documentation on how to make your custom loot tables compatible with LTOS.
-[https://github.com/gibbsly/ltos](https://github.com/gibbsly/ltos)
+[https://github.com/gibbsly/ltos?tab=readme-ov-file#mixing-loot-tables](https://github.com/gibbsly/ltos?tab=readme-ov-file#mixing-loot-tables)
 
 # Event Handler API
 (Cartographer's Event Handler API documentation will eventually be uploaded here, for custom working with said API. For now, this system's documentation is not yet finished.)
