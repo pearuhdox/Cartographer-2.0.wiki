@@ -238,7 +238,7 @@ In short, a 20% chance per level to reroll negative RNG for a more favorable out
 
 Provides the user with [5% * level] Ranged Damage Attribute.
 
-Precision will not affect bows or crossbows that are not using Custom Ranged Damage.
+Precision will not affect bows or crossbows that are not using Custom Ranged Damage. This enchant should not be used unless you are using the Ranged Damage Attribute on weapons.
 
 ---
 
