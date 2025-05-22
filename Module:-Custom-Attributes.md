@@ -1,16 +1,7 @@
 
 # Item Formats
 
-Custom Attributes can be applied to items via two different syntaxes. Quick Format is a format in custom data designed for easy readability and quick mapping. This format is the recommended format for maps not running many extra complicated datapacks and are just running Cartographer. Verbose Format uses an item's attribute modifiers nbt to add an attribute with less inventory checks. While both systems do have a performance load on inventory swap, Verbose will save a couple tps over Quick format.
-
-Quick Format also cannot specify the precise slot in which the attribute will activate. It will activate in whatever slot is valid for that item. For held items this will include mainhand and offhand. For armor items, it is restricted to the slot in which they are allowed to be equipped. (Armor items will not work in either hand.)
-
-Verbose Format will allow the precise specification of which slot an attribute activates in.
-
-Quick Format can be disabled with the following command to regain performance. Setting this value to 0 instead of 1 will re-enable quick format:
-`scoreboard players set $disable_custom_attr_syntax ca.gamerule 1`
-
-## Quick Format Example
+Custom Attributes can be applied to items via the following syntax. 
 
 The following is a lime dye item that will give 5 Flat Ranged Damage whenever it is held.
 `/give @p minecraft:lime_dye[minecraft:custom_data={custom_attributes:{ranged_damage:{value:{amount:5.0},percent:{amount:0.0}}}}]`
@@ -18,61 +9,22 @@ The following is a lime dye item that will give 5 Flat Ranged Damage whenever it
 The following is a lime dye item that will give 100% Percent Additional Ranged Damage whenever it is held.
 `/give @p minecraft:lime_dye[minecraft:custom_data={custom_attributes:{ranged_damage:{value:{amount:0.0},percent:{amount:1.0}}}}]`
 
-In both formats, an amount of 1.0 represents a percentage of 100% for percentage values. A decimal value will represent the percentage increase less than 100%. Negative values are allowed for decreases.
-
-## Verbose Format Example
-
-The following is a diamond item that will give 5 Flat Ranged Damage whenever it is in the user's offhand.
-`/give @p diamond[attribute_modifiers=[{**Id:**"ca.attr_ranged_damage_offh_value",type:"minecraft:oxygen_bonus",amount:0.0000000005,operation:"add_value",slot:"offhand"}]]`
-
-The following is a diamond item that will give 100% Percent Additional Ranged Damage whenever it is in the user's offhand.
-`/give @p diamond[attribute_modifiers=[{**Id:**"ca.attr_ranged_damage_offh_percent",type:"minecraft:oxygen_bonus",amount:0.0000000001,operation:"add_value",slot:"offhand"}]]`
-
-In Verbose Format, all custom attributes are a very small value of the "Oxygen Bonus" attribute. The type specified in attribute modifiers must be "minecraft:oxygen_bonus"
-
-The slot is specified to determine which slots this attribute is applied and is thus active in.
-
-The amount must always be a value multiplied by `0.0000000001`. For example, `0.0000000005` represents an amount of 5.0 in Quick Format. For percentages, a value of 1.0 represents 100%. Negative values are allowed, and are specified by adding a negative sign before the amount, such as `-0.0000000001`.
-
-The operation must remain as an "add_value" operation.
-
-Finally, the id must remain as one of a limited set of ids for that attribute. The following is a list of acceptable ids, substituting "name" with the name of the attribute specified on this documentation. The id will control whether the custom attribute is a value (adds a flat amount) or a percent (multiplies the total value by a percent).
-
-`ca.attr_name_main_value`
-`ca.attr_name_main_percent`
-`ca.attr_name_offh_value`
-`ca.attr_name_offh_percent`
-`ca.attr_name_head_value`
-`ca.attr_name_head_percent`
-`ca.attr_name_body_value`
-`ca.attr_name_body_percent`
-`ca.attr_name_legs_value`
-`ca.attr_name_legs_percent`
-`ca.attr_name_feet_value`
-`ca.attr_name_feet_percent`
+An amount of 1.0 represents a percentage of 100% for percentage values. A decimal value will represent the percentage increase less than 100%. Negative values are allowed for decreases.
 
 # Item Use
 
 Player Custom Attributes are checked every time the player updates their inventory.
-Mob Custom Attributes are only checked when the mob has specific tags to read their inventory. Mobs must be given the following tags to read attributes:
+Mob Custom Attributes are only checked on spawning when the mob has specific tags to read their inventory. Mobs must be given the following tag to read attributes:
 
 `ca.has_custom_attr` - for reading any attribute in any slot
 
-Then one of these tags must be given based on which items the datapack needs to read on the mob.
-`ca.attr_slot_head`
-`ca.attr_slot_body`
-`ca.attr_slot_legs`
-`ca.attr_slot_feet`
-`ca.attr_slot_main`
-`ca.attr_slot_offh`
-
-Without these tags, custom attributes will not be read properly on mobs and unintended behavior may occur.
+Without this tags, custom attributes will not be read properly on mobs and unintended behavior may occur.
 
 # Custom Attributes
 
 This is a list of every custom attribute added by Cartographer - Custom Attributes.
 
-`Id` is the value substituted into the id for a verbose attribute.
+`Id` is the name of the attribute used in custom data for an item.
 
 ## Ranged Damage
 
