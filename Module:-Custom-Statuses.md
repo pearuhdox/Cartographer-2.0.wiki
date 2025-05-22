@@ -615,7 +615,23 @@ Parameters:
 - Tag: The tag to apply to the entity while this event is active.
 - Id: The namespace ID assigned to the attribute via the attribute command while this event is active.
 - Value: The value of the attribute applied.
-- Operation: The operation used by the attribute command to apply the value.
+- Operation: The operation used by the attribute command to apply the value. This should be a valid operation in the attribute command.
+- Tick Command: A command to run every tick this event is run.
+
+---
+
+## Custom Attribute
+
+Event Call: `function carto_event:api/create_single_entity_event {event:"custom_statuses/custom_attribute",duration:161,delay:0,parameters:{type:"ranged_damage",tag:"ca.custom_attr_test",operation:"value",amount:1.0,tick_command:""},merge_behavior:"none"}}`
+
+Applies the attribute modifier to the event target for the duration.
+Merge Behavior is none, meaning multiple of these can be active at once.
+
+Parameters:
+- Type: The name of the attribute, in `minecraft:attribute` format
+- Tag: The tag to apply to the entity while this event is active.
+- Amount: The value of the attribute applied.
+- Operation: The operation used by the attribute command to apply the value. This should be either "value" or "percent" like on a custom attribute item definition.
 - Tick Command: A command to run every tick this event is run.
 
 ---
