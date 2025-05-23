@@ -612,8 +612,8 @@ Merge Behavior is none, meaning multiple of these can be active at once.
 
 Parameters:
 - Type: The name of the attribute, in `minecraft:attribute` format
-- Tag: The tag to apply to the entity while this event is active.
-- Id: The namespace ID assigned to the attribute via the attribute command while this event is active.
+- Tag: The tag to apply to the entity while this event is active. **This should be a unique tag. If it is shared with another event, or left empty, the event will not apply the effect.**
+- Id: The namespace ID assigned to the attribute via the attribute command while this event is active. **This should be unique, otherwise events may stack improperly.**
 - Value: The value of the attribute applied.
 - Operation: The operation used by the attribute command to apply the value. This should be a valid operation in the attribute command.
 - Tick Command: A command to run every tick this event is run.
@@ -629,9 +629,29 @@ Merge Behavior is none, meaning multiple of these can be active at once.
 
 Parameters:
 - Type: The name of the attribute, in `minecraft:attribute` format
-- Tag: The tag to apply to the entity while this event is active.
+- Tag: The tag to apply to the entity while this event is active. **This should be a unique tag. If it is shared with another event, or left empty, the event will not apply the effect.**
 - Amount: The value of the attribute applied.
 - Operation: The operation used by the attribute command to apply the value. This should be either "value" or "percent" like on a custom attribute item definition.
+- Tick Command: A command to run every tick this event is run.
+
+---
+
+## Custom Enchantment
+
+Event Call: `function carto_event:api/create_single_entity_event {event:"custom_statuses/custom_enchant",duration:161,delay:0,parameters:{enchant_id:"cartographer_custom_enchantments:weapon/damage/general/hex_eater",enchant_name:"hex_eater",tag:"ca.custom_ench_test",level:1,tick_command:""},merge_behavior:"none"}`
+
+Applies the specified Enchantment to the event target for the duration. Not all enchantments work, but most weapon and passive enchantments from Cartographer will work. **Vanilla enchantments will not work.**
+Merge Behavior is none, meaning multiple of these can be active at once.
+
+If an enchantment does not work for this event, please create an issue for it. I will determine if it should work properly and behavior needs to be adjusted, or if it should join a list of banned enchantments. If/when there are banned enchantments, they will appear in this list.
+
+Enchantments that affect specific items and their behavior (e.g. Soulbound, Repeating, Auto Charge, Scavenger, Curse of Haunting) will not work with this event.
+
+Parameters:
+- Enchant Id: The name of the enchant, used in the `/enchant` command
+- Enchant Name: The name of the enchant, otherwise the last whole word of the id after a '/'.
+- Tag: The tag to apply to the entity while this event is active. **This should be a unique tag. If it is shared with another event, or left empty, the event will not apply the effect.**
+- Level: The level of the enchant applied.
 - Tick Command: A command to run every tick this event is run.
 
 ---
