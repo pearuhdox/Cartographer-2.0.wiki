@@ -1463,6 +1463,16 @@ Applies the Silenced Event.
 
 ---
 
+### Deafened
+
+**Syntax:** `{id:"deafened",duration:200}`
+
+**Id:** `deafened`
+
+Applies the Deafened Event.
+
+---
+
 ### Slowness
 
 **Syntax:** `{id:"slowness",amplifier:0b,duration:200}`
