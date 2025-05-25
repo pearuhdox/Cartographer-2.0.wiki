@@ -12,8 +12,4 @@ To navigate to information about the datapack, or modules of the datapack, use t
 
 **Module: Custom Statuses** - Documentation for Custom Statuses
 
-**Module: Mimics** - Documentation for Mimics
-
-**Module: Mob Abilities** - Documentation for Mob Abilities
-
 **Module: Repair Stations** - Documentation for Repair Stations
