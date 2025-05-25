@@ -258,6 +258,17 @@ Parameters:
 
 ---
 
+## Deafened
+
+Event Call: `function carto_event:api/create_single_entity_event {event:"custom_statuses/deafened",duration:400,delay:0,parameters:{tick_command:""},merge_behavior:"custom"}`
+
+Disables player and mob based sound categories for the event target.
+
+Parameters:
+- Tick Command: A command to run every tick this event is run.
+
+---
+
 ## Confused
 
 Event Call: `function carto_event:api/create_single_entity_event {event:"custom_statuses/confused",duration:305,delay:000,parameters:{damage:4,range:12,speed_bonus:0.1,kb_bonus:1,kbr_bonus:0.5,attack_bonus:1,block_duration:400,tick_command:"",proc_command:""},merge_behavior:"custom"}`
@@ -1239,6 +1250,31 @@ Applies the Nullify Event.
 Chance is increased by +4% per level.
 
 Applies the Evasion Event.
+
+---
+
+### Defiance
+
+**Syntax:** `{duration:300,amplifier:1b,id:"defiance"}`
+
+**Id:** `defiance`
+
+**Amplifier:** Controls the amount of health set when a lethal hit occurs.
+Health is +2 per level.
+
+Applies the Defiance Event (with immunity time of 3 seconds and bailout of 0).
+
+---
+
+### Warding
+
+**Syntax:** `{duration:300,amplifier:1b,id:"warding"}`
+
+**Id:** `warding`
+
+**Amplifier:** Controls the number of cascading hits. Cascading hits is equal to level.
+
+Applies the Warding Event (with a time between cascading hits of 1 second, 100% of damage taken, and 100 max cascades).
 
 ---
 
