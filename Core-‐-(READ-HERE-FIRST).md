@@ -21,5 +21,19 @@ It is important to note that no module in Cartographer will work properly withou
 Cartographer runs Gibbsly's LTOS library, which replaces all the loot tables for blocks and entities with identical ones that drop a marker item to detect if an entity was killed or block was broken. While using Cartographer, remove all added replacements to vanilla loot tables and modify these Cartographer ones directly. These can be found within Cartographer's Core datapack, in the minecraft datapack section. Additionally, refer to Gibbsly's documentation on how to make your custom loot tables compatible with LTOS.
 [https://github.com/gibbsly/ltos?tab=readme-ov-file#mixing-loot-tables](https://github.com/gibbsly/ltos?tab=readme-ov-file#mixing-loot-tables)
 
+# Cartographer Equipment Stat Tracking Behavior
+Cartographer uses unique rules unlike Vanilla Minecraft's enchantments and attributes to better control what stats apply based on the slots items are placed in.
+
+By default, Custom Enchantments, Attributes, and Custom Status Action data tracks with the following rules.
+- Armor Items and wearable items are not tracked in any held slot.
+- Items placed in the offhand will not be tracked unless they are in the `#cartographer_core:offhand_allowed` tag. By default, this tag includes all ranged and throwable weapons, fishing rods, shields, totems, dyes, and nether stars.
+- Items of the above tag that have the `weapon` item component will not be tracked.
+
+Several custom data tags exist to give more customization to items. This controls what stats (custom attributes, custom enchantments, custom status actions). These will modify the above behavior.
+
+`allow_offhand`: This will allow the item to have tracked custom stats in the offhand slot.
+`disable_offhand`: This will prevent the item from tracking custom stats in the offhand slot (if it is allowed to).
+`disable_mainhand`: This will prevent the item from tracking custom stats in the mainhand slot (if it is allowed to).
+
 # Event Handler API
 (Cartographer's Event Handler API documentation will eventually be uploaded here, for custom working with said API. For now, this system's documentation is not yet finished.)
