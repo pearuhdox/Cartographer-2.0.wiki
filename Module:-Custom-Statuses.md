@@ -534,6 +534,37 @@ Parameters:
 
 ---
 
+## Defiance
+
+Event Call: `function carto_event:api/create_single_entity_event {event:"custom_statuses/defiance",duration:900,delay:0,parameters:{health_floor:80,immunity_time:100,bailout:0,tick_command:"",proc_command:""},merge_behavior:"custom"}`
+
+The event target will survive a lethal hit. Then they become immune for an amount of time, and have their health set to a specified amount.
+
+Parameters:
+- Health Floor: The health the target (multiplied by 10) will be set to when they take a lethal hit.
+- Immunity Time: The time (in ticks) the target will be unable to take damage for.
+- Bailout: The number of mobs that must be killed while immune. If this is above 0, and the target does not kill those mobs, the target will be executed at the end of the immunity time.
+- Tick Command: A command to run every tick this event is run.
+- Proc Command: A command to run every time this event activates.
+
+---
+
+## Warding
+
+Event Call: `function carto_event:api/create_single_entity_event {event:"custom_statuses/warding",duration:1200,delay:0,parameters:{resistance_percent:100,max_cascade:100,cascade_count:2,cascade_time:20,tick_command:"",proc_command:""},merge_behavior:"custom"}`
+
+The event target will split all incoming damage into multiple smaller pieces over time. Only the initial partial hit and the final "cascaded" hit can be lethal.
+
+Parameters:
+- Resistance Percent: The total percentage of damage the target will take (set to 100 meaning that all damage will be split. Set to 75 will mean that 25% of damage will be resisted, and the remaining 75% will be split).
+- Max Cascade: The maximum allowed cascading hits that can be queued.
+- Cascade Count: The number of additional hits that will be queued to deal damage. All damage of the hit is split into these hits and the initial hit. (E.g. a Cascade Count of 2 will split the non-resisted damage into 3 equal hits, where 1 hit is the initial hit and 2 hits are the cascading hits).
+- Cascade Time: The time in ticks between the cascading hits.
+- Tick Command: A command to run every tick this event is run.
+- Proc Command: A command to run every time this event activates.
+
+---
+
 ## Absorption
 
 Event Call: `function carto_event:api/create_single_entity_event {event:"custom_statuses/absorption",duration:600,delay:000,parameters:{tick_count:0,seconds:20,tick_rate:20,amount:1,cap:12,tick_command:""},merge_behavior:"custom"}`
