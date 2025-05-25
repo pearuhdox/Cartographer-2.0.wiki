@@ -696,6 +696,17 @@ Note that any effects that are not Vanilla Effect or Stealth (Player) will not d
 - Wither
 - Bleeding
 - Execute
+- Deafened
+- Grounded
+- Silenced
+- Cleansed
+- Purged
+- Unstoppable
+- Warding
+- Defiance
+- Nullify
+- Evasion
+
 
 The following is an example of an item created with `apply_status` custom data (More specific references to data provided below).
 
