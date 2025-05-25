@@ -8,6 +8,8 @@ To navigate to information about the datapack, or modules of the datapack, use t
 
 **Core and Libraries** - Installation instructions, Core documentation, Library information.
 
+**Module: Custom Attributes** - Documentation for Custom Attributes
+
 **Module: Custom Enchantments** - Documentation for Custom Enchantments
 
 **Module: Custom Statuses** - Documentation for Custom Statuses
