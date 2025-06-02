@@ -476,14 +476,13 @@ Parameters:
 
 ## Stealth (Mob)
 
-`function carto_event:api/create_single_entity_event {event:"custom_statuses/stealth/mob",duration:200,delay:000,parameters:{reveal_range:3,keep_armor:0,keep_weapons:0,particle_density:3,particle_spread:1,tick_command:""},merge_behavior:"custom"}`
+`function carto_event:api/create_single_entity_event {event:"custom_statuses/stealth/mob",duration:200,delay:000,parameters:{reveal_range:3,keep_equipment:0,particle_density:3,particle_spread:1,tick_command:""},merge_behavior:"custom"}`
 
 The event target is invisible and makes no noise. Additionally their armor is temporarily removed. When the entity takes damage, it is instead revealed and this effect ends early. This also happens if the entity is too close to a player.
 
 Parameters:
 - Reveal Range: The distance which causes the event target to reveal itself (if a player is within it).
-- Keep Armor: When set to 1, armor is kept instead of removed.
-- Keep Weapons: When set to 1, weapons are kept instead of removed.
+- Keep Equipment: When set to 1, all equipment is kept instead of removed.
 - Particle Density: The density rate of particles the mob emits while the event is active.
 - Particle Spread: The spread of the particles the mob emits while the event is active.
 - Tick Command: A command to run every tick this event is run.
