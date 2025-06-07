@@ -721,6 +721,8 @@ will be inflicted on the target of an action (target), or the user of the item (
 
 In order for these effects to be checked on players, the item must have the "**Coating**" enchantment, added by Custom Statuses. A book for it can be found in the creative menu. If the item does not have Coating, the item will not be tracked for potential effects on players.
 
+You can find this enchantment in the creative menu via searching for it, and it can also be applied via the enchant command, the id is "cartographer_custom_statuses:coating"
+
 **_The item will not be checked for Custom Statuses without this Enchantment._**
 
 
