@@ -1,5 +1,5 @@
 Custom Statuses run off an event system, where the status debuffs can be applied directly by events.
-Additionally, items can be given nbt to automatically inflict specific events on mob targets or the user.
+Additionally, items can 1. be given nbt to automatically inflict specific events on mob targets or the user.
 
 # Custom Status Events
 
@@ -699,6 +699,9 @@ Parameters:
 
 # Custom Status Item Application
 
+
+## Basic Syntax
+
 Custom Statuses can be applied to entities by items the player can use. These items will automatically run set events on mobs based on the item's `custom_data` component.
 
 The `apply_status` `custom_data` component is used to determine what effects are applied. This data structure has multiple parts.
@@ -713,9 +716,15 @@ will be inflicted on the target of an action (target), or the user of the item (
 - `<status_name>` The name of the status to be applied.
 - `<conditions>` A list of additional parameters that must be true for this specific effect to activate.
 
+
+## Coating Enchantment
+
 In order for these effects to be checked on players, the item must have the "**Coating**" enchantment, added by Custom Statuses. A book for it can be found in the creative menu. If the item does not have Coating, the item will not be tracked for potential effects on players.
 
 **_The item will not be checked for Custom Statuses without this Enchantment._**
+
+
+## Status Behavior
 
 Some statuses and actions have additional parameters that must be specified. More detail will be provided on the specific status's information call. Many status effects can work on players, but may have unintentional behavior when being used in that way.
 
@@ -748,6 +757,8 @@ Note that any effects that are not Vanilla Effect or Stealth (Player) will not d
 - Nullify
 - Evasion
 
+
+## Example
 
 The following is an example of an item created with `apply_status` custom data (More specific references to data provided below).
 
