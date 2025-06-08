@@ -722,7 +722,7 @@ When placed on a pickaxe, this enchantment activates when you begin to break a s
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/storm`
 
-Moving and attacking charges up Storm. When fully charged, your next attack will unleash a storm that deals damage based on your attacking weapon over time. The storm's duration will be increased by 1 second per level of Storm.
+Moving and attacking charges up Storm. When fully charged, your next attack will unleash a storm that deals damage based on your attacking weapon over time. The storm's duration will be increased by 1.5 seconds per level of Storm.
 
 When placed on a pickaxe, this enchantment charges when breaking spawners and moving, and will activate when fully charged.
 
@@ -766,11 +766,11 @@ When you take direct damage, your next attack within 8 seconds deals an addition
 
 #### Reconstruction
 
-**Max Level:** 10
+**Max Level:** 20
 **Allowed On Mobs:** No
 **Enchant Id:** `cartographer_custom_enchantments:passive/reconstruction`
 
-This item has a (5% * level) chance to regain 1 durability every 5 seconds.
+This item has a (15% * level) chance to regain 1 durability every 5 seconds. When chance exceeds 100% / 200%, 1 / 2 durability is restored every 5 seconds, and the percentage leftover is the chance of restoring an additional durability point.
 
 ---
 
