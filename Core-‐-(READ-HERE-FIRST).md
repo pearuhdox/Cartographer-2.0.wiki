@@ -32,8 +32,11 @@ By default, Custom Enchantments, Attributes, and Custom Status Action data track
 Several custom data tags exist to give more customization to items. This controls what stats (custom attributes, custom enchantments, custom status actions). These will modify the above behavior.
 
 `allow_offhand`: This will allow the item to have tracked custom stats in the offhand slot.
+
 `disable_offhand`: This will prevent the item from tracking custom stats in the offhand slot (if it is allowed to).
+
 `disable_mainhand`: This will prevent the item from tracking custom stats in the mainhand slot (if it is allowed to).
+
 
 # Event Handler API
 (Cartographer's Event Handler API documentation will eventually be uploaded here, for custom working with said API. For now, this system's documentation is not yet finished.)
