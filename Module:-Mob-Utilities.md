@@ -216,6 +216,15 @@ When the following tag is applied to a mob, the corresponding command will be ru
 
 ---
 
+### On Projectile Listener
+Tags: `ca.listen_on_projectile`
+
+Example Summon: `summon minecraft:blaze ~ ~ ~ {Tags:["ca.listen_on_projectile"],data:{listen_on_projectile:"say test"}}`
+
+When the following tag is applied to a mob, the corresponding command will be run whenever the mob creates a projectile _(on the projectile)_.
+
+---
+
 ### Sonic Listener
 Tags: `ca.listen_sonic`
 
