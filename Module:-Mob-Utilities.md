@@ -212,7 +212,7 @@ Tags: `ca.listen_projectile`
 
 Example Summon: `summon minecraft:blaze ~ ~ ~ {Tags:["ca.listen_projectile"],data:{listen_projectile:"say test"}}`
 
-When the following tag is applied to a mob, the corresponding command will be run whenever the mob creates a projectile.
+When the following tag is applied to a mob, the corresponding command will be run whenever the mob creates a projectile _(executed as and at the source mob)_.
 
 ---
 
@@ -221,7 +221,7 @@ Tags: `ca.listen_on_projectile`
 
 Example Summon: `summon minecraft:blaze ~ ~ ~ {Tags:["ca.listen_on_projectile"],data:{listen_on_projectile:"say test"}}`
 
-When the following tag is applied to a mob, the corresponding command will be run whenever the mob creates a projectile _(on the projectile)_.
+When the following tag is applied to a mob, the corresponding command will be run whenever the mob creates a projectile _(executed as and at the projectile)_.
 
 ---
 
