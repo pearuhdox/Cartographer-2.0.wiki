@@ -335,7 +335,7 @@ Kill enchantments will also trigger when the user breaks a spawner, if the encha
 ### On Kill Enchantments
 
 <details>
-<summary>(Click for Vanilla Attribute Enchants)</summary>
+<summary>(Click for On Kill Enchants)</summary>
 
 #### Bracing
 
@@ -416,7 +416,7 @@ When the user kills an entity, they gain a (10% * level) increase to Movement Sp
 ### Passive Enchantments
 
 <details>
-<summary>(Click for Vanilla Attribute Enchants)</summary>
+<summary>(Click for Passive Enchants)</summary>
 
 #### Evasion
 
@@ -477,6 +477,9 @@ Custom Enchantments features the bulk of enchantments offered by Cartographer. T
 ---
 
 ### Passive Defense Enchantments
+
+<details>
+<summary>(Click for Passive Defense Enchants)</summary>
 
 #### Adrenaline
 
@@ -620,7 +623,12 @@ Receive (12% * level) enchantment resistance when only being targeted by 1 mob. 
 
 ---
 
+</details>
+
 ### Passive Offense Enchants
+
+<details>
+<summary>(Click for Passive Offense Enchants)</summary>
 
 #### Aberration
 
@@ -796,6 +804,11 @@ When you take direct damage, your next attack within 8 seconds deals an addition
 
 ---
 
+</details>
+
+<details>
+<summary>(Click for Passive Other Enchants)</summary>
+
 ### Passive Other Enchantments
 
 #### Reconstruction
@@ -828,7 +841,13 @@ While worn or held, break all nearby cobwebs and other hazardous plants near you
 
 ---
 
+</details>
+
+
 ### Tool Enchantments
+
+<details>
+<summary>(Click for Tool Enchants)</summary>
 
 #### Drilling
 
@@ -870,7 +889,12 @@ This tool can break blocks from other tool categories at 75% effectiveness.
 
 ---
 
+</details>
+
 ### General Weapon Damage Enchantments
+
+<details>
+<summary>(Click for Weapon Damage Enchants)</summary>
 
 #### Chaotic
 
@@ -954,7 +978,12 @@ This weapon deals (2 * level) extra damage if the attack hits a non-humanoid ent
 
 ---
 
+</details>
+
 ### Melee Weapon Damage Enchantments
+
+<details>
+<summary>(Click for Melee Weapon Damage Enchants)</summary>
 
 #### Leverage
 
@@ -976,7 +1005,12 @@ This weapon deals (2 * level) extra damage if the attack was a sprint hit.
 
 ---
 
+</details>
+
 ### Ranged Weapon Damage Enchantments
+
+<details>
+<summary>(Click for Ranged Weapon Damage Enchants)</summary>
 
 #### Overcharge
 
@@ -1008,7 +1042,12 @@ This weapon deals (2 * level) extra damage if the target is further than 12 bloc
 
 ---
 
+</details>
+
 ### Unique Weapon General Enchantments
+
+<details>
+<summary>(Click for Unique Weapon General Enchants)</summary>
 
 #### Explosive
 
@@ -1054,7 +1093,12 @@ This also activates when using any enchant that charges/channels the item, such 
 
 ---
 
+</details>
+
 ### Unique Weapon Melee Enchantments
+
+<details>
+<summary>(Click for Unique Weapon Melee Enchants)</summary>
 
 #### Ambushing
 
@@ -1176,7 +1220,12 @@ When used by a mob, this will create a thrusting custom attack that replaces nor
 
 ---
 
+</details>
+
 ### Unique Weapon Ranged Enchantments
+
+<details>
+<summary>(Click for Unique Weapon Ranged Enchants)</summary>
 
 #### Barbed
 
@@ -1272,7 +1321,12 @@ Projectiles from this ranged weapon that hit enemies will burst into shrapnel. S
 
 ---
 
+</details>
+
 ### Other Enchantments
+
+<details>
+<summary>(Click for Other Enchants)</summary>
 
 #### Auto Charge
 
@@ -1353,7 +1407,12 @@ The following tags can be applied for additional control in the custom data comp
 
 ---
 
+</details>
+
 ### Curses
+
+<details>
+<summary>(Click for Curse Enchants)</summary>
 
 #### Clumsiness
 
@@ -1522,3 +1581,5 @@ When the holder dies, the item loses 33% of its remaining durability.
 When the holder is holding an item with two handed and an item in their other hand slot, the Two Handed item will disable all of its enchantments. At level 2, all stats are disabled instead.
 
 ---
+
+</details>
