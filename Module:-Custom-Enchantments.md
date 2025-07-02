@@ -87,8 +87,6 @@ Provides the wearer with [8% * level] melee damage resistance. Like Protection, 
 
 Provides the wearer with [8% * level] projectile damage resistance. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
----
-
 </details>
 
 ---
