@@ -99,10 +99,12 @@ All Custom Attributes Enchantments add attributes to the player. It is not recom
 
 ---
 
+### Vanilla Attribute Enchantments
+
 <details>
 <summary>(Click for Vanilla Attribute Enchants)</summary>
 
-### Agility
+#### Agility
 
 **Max Level:** 3
 **Allowed On Mobs:** Yes
@@ -112,7 +114,7 @@ Provides the wearer with +1 Block of Jump Strength attribute per level.
 
 ---
 
-### Celerity
+#### Celerity
 
 **Max Level:** 10
 **Allowed On Mobs:** Yes
@@ -122,7 +124,7 @@ Provides the wearer with [4% * level] Movement Speed attribute.
 
 ---
 
-### Dexterity
+#### Dexterity
 
 **Max Level:** 10
 **Allowed On Mobs:** Yes
@@ -132,7 +134,7 @@ Provides the wearer with [10% * level] Attack Speed attribute.
 
 ---
 
-### Extended
+#### Extended
 
 **Max Level:** 10
 **Allowed On Mobs:** No
@@ -142,7 +144,7 @@ Provides the user with [0.25 * level] Block and Entity Interaction Range Attribu
 
 ---
 
-### Finesse
+#### Finesse
 
 **Max Level:** 10
 **Allowed On Mobs:** Yes
@@ -152,7 +154,7 @@ Provides the user with [5% * level] Attack Damage Attribute.
 
 ---
 
-### Handling
+#### Handling
 
 **Max Level:** 10
 **Allowed On Mobs:** No
@@ -162,7 +164,7 @@ Provides the user with [(7 + [level^2]/4)] Mining Efficiency Attribute.
 
 ---
 
-### Immovable
+#### Immovable
 
 **Max Level:** 10
 **Allowed On Mobs:** Yes
@@ -173,7 +175,7 @@ Provides the user with [0.1 * level] Knockback Resistance Attribute.
 ---
 
 
-### Traveling
+#### Traveling
 
 **Max Level:** 3
 **Allowed On Mobs:** Yes
@@ -183,7 +185,7 @@ Provides the user with [1 * level] Step Height Attribute.
 
 ---
 
-### Vitality
+#### Vitality
 
 **Max Level:** 10
 **Allowed On Mobs:** Yes
@@ -195,10 +197,12 @@ Provides the user with [5% * level] Max Health Attribute.
 
 </details>
 
+### Custom Attribute Enchantments
+
 <details>
 <summary>(Click for Custom Attribute Enchants)</summary>
 
-### Amplitude
+#### Amplitude
 
 **Max Level:** 10
 **Allowed On Mobs:** Yes
@@ -208,7 +212,7 @@ Provides the wearer with [10% * level] AoE Size Attribute, increasing the size o
 
 ---
 
-### Cloudstep
+#### Cloudstep
 
 **Max Level:** 1
 **Allowed On Mobs:** No
@@ -218,7 +222,7 @@ Provides the wearer with +1 Extra Jump Count Attribute.
 
 ---
 
-### Echo
+#### Echo
 
 **Max Level:** 10
 **Allowed On Mobs:** Yes
@@ -230,7 +234,7 @@ In short, provides the holder with +1 Restrike Hit with this weapon per level, i
 
 ---
 
-### Invigorated
+#### Invigorated
 
 **Max Level:** 10
 **Allowed On Mobs:** No
@@ -240,7 +244,7 @@ Provides the user with [10% * level] Healing Power Attribute.
 
 ---
 
-### Lifesteal
+#### Lifesteal
 
 **Max Level:** 10
 **Allowed On Mobs:** Yes
@@ -252,7 +256,7 @@ In short, provides the user a 5% chance per level to restore 2 health on attacki
 
 ---
 
-### Lucky
+#### Lucky
 
 **Max Level:** 10
 **Allowed On Mobs:** Yes
@@ -264,7 +268,7 @@ In short, a 20% chance per level to reroll negative RNG for a more favorable out
 
 ---
 
-### Precision
+#### Precision
 
 **Max Level:** 10
 **Allowed On Mobs:** Yes
@@ -276,7 +280,7 @@ Precision will not affect bows or crossbows that are not using Custom Ranged Dam
 
 ---
 
-### Resonance
+#### Resonance
 
 **Max Level:** 10
 **Allowed On Mobs:** Yes
@@ -286,7 +290,7 @@ Provides the user with [10% * level] AoE Damage Attribute, increasing the damage
 
 ---
 
-### Reverb
+#### Reverb
 
 **Max Level:** 10
 **Allowed On Mobs:** No
@@ -298,7 +302,7 @@ In short, provides the holder with +1 Chaining Hit with this weapon per level, w
 
 ---
 
-### Technique
+#### Technique
 
 **Max Level:** 10
 **Allowed On Mobs:** Yes
@@ -308,7 +312,7 @@ Provides the holder with [10% per level] Precise Hit Chance Attribute.
 
 ---
 
-### Windborn
+#### Windborn
 
 **Max Level:** 1
 **Allowed On Mobs:** No
