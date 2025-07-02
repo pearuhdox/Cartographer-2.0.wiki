@@ -26,15 +26,17 @@ This is a list of every custom attribute added by Cartographer - Custom Attribut
 
 `Id` is the name of the attribute used in custom data for an item.
 
-## Ranged Damage
+<details>
+<summary>Ranged Damage</summary>
 
 **Id:** 'ranged_damage'
 
 Controls the damage of projectiles the user fires or throws, such as arrows, tridents, snowballs, or potions.
 
+</details>
 ---
 
-## Ranged Velocity
+### Ranged Velocity
 
 **Id:** 'ranged_velocity'
 
@@ -42,7 +44,7 @@ Controls the speed of projectiles the user fires or throws, such as arrows, trid
 
 ---
 
-## Combat Luck
+### Combat Luck
 
 **Id:** 'combat_luck'
 
@@ -50,7 +52,7 @@ Controls the outcome of combat based chance effects in Attributes and in other C
 
 ---
 
-## Potion Size
+### Potion Size
 
 **Id:** 'potion_size'
 
@@ -58,7 +60,7 @@ Controls the size of a splash potion thrown by the player for afflicting custom 
 
 ---
 
-## AoE Size
+### AoE Size
 
 **Id:** 'aoe_size'
 
@@ -66,7 +68,7 @@ Controls the size of various AoE effects in Cartographer datapacks, as well as s
 
 ---
 
-## AoE Damage
+### AoE Damage
 
 **Id:** 'aoe_damage'
 
@@ -74,7 +76,7 @@ Controls the damage of various AoE effects in Cartographer datapacks, as well as
 
 ---
 
-## Status Inflict Damage
+### Status Inflict Damage
 
 **Id:** 'status_inflict_damage'
 
@@ -84,7 +86,7 @@ Status Inflict Attributes do not affect Vanilla Potion Effects.
 
 ---
 
-## Status Inflict Duration
+### Status Inflict Duration
 
 **Id:** 'status_inflict_duration'
 
@@ -94,7 +96,7 @@ Status Inflict Attributes do not affect Vanilla Potion Effects.
 
 ---
 
-## Status Inflict Potency
+### Status Inflict Potency
 
 **Id:** 'status_inflict_potency'
 
@@ -104,7 +106,7 @@ Status Inflict Attributes do not affect Vanilla Potion Effects.
 
 ---
 
-## Status Apply Duration
+### Status Apply Duration
 
 **Id:** 'status_apply_duration'
 
@@ -114,7 +116,7 @@ Status Apply Attributes do not affect Vanilla Potion Effects.
 
 ---
 
-## Status Apply Potency
+### Status Apply Potency
 
 **Id:** 'status_apply_potency'
 
@@ -124,7 +126,7 @@ Status Apply Attributes do not affect Vanilla Potion Effects.
 
 ---
 
-## Healing Power
+### Healing Power
 
 **Id:** 'healing_power'
 
@@ -134,7 +136,7 @@ When negative, instead this healing is reduced from each healing event, reducing
 
 ---
 
-## Lucky Hit Chance
+### Lucky Hit Chance
 
 **Id:** 'lucky_hit_chance'
 
@@ -142,7 +144,7 @@ Controls the chance of which any direct attack from the user is a "lucky hit" de
 
 ---
 
-## Lucky Hit Damage
+### Lucky Hit Damage
 
 **Id:** 'lucky_hit_damage'
 
@@ -150,7 +152,7 @@ Controls the damage of any lucky hit. Any flat damage added is in addition to th
 
 ---
 
-## Chaining Hit Chance
+### Chaining Hit Chance
 
 **Id:** 'chaining_hit_chance'
 
@@ -160,7 +162,7 @@ As a note, mobs cannot use Chaining Hits.
 
 ---
 
-## Chaining Hit Damage
+### Chaining Hit Damage
 
 **Id:** 'chaining_hit_damage'
 
@@ -168,7 +170,7 @@ Controls the damage of a user's "chaining attacks". Any flat damage added is in 
 
 ---
 
-## Chaining Hit Amount
+### Chaining Hit Amount
 
 **Id:** 'chaining_hit_amount'
 
@@ -176,7 +178,7 @@ Controls the chain count of a user's "chaining attacks". Any additional +1 value
 
 ---
 
-## Restrike Hit Chance
+### Restrike Hit Chance
 
 **Id:** 'restrike_hit_chance'
 
@@ -184,7 +186,7 @@ Controls the chance of which any direct attack from the user is a "restrike atta
 
 ---
 
-## Restrike Hit Damage
+### Restrike Hit Damage
 
 **Id:** 'restrike_hit_damage'
 
@@ -192,7 +194,7 @@ Controls the damage of a user's "restrike attacks". Any flat damage added is in 
 
 ---
 
-## Restrike Hit Amount
+### Restrike Hit Amount
 
 **Id:** 'restrike_hit_amount'
 
@@ -200,7 +202,7 @@ Controls the restrike count of a user's "restrike attacks". Any additional +1 va
 
 ---
 
-## Restrike Hit Rate
+### Restrike Hit Rate
 
 **Id:** 'restrike_hit_rate'
 
@@ -208,7 +210,7 @@ Controls the time between a user's "restrike attacks". The value of this attribu
 
 ---
 
-## Life Drain Chance
+### Life Drain Chance
 
 **Id:** 'life_drain_chance'
 
@@ -216,7 +218,7 @@ Controls the chance of any attack from the user restoring 1 health to the user. 
 
 ---
 
-## Life Drain Amount
+### Life Drain Amount
 
 **Id:** 'life_drain_amount'
 
@@ -224,7 +226,7 @@ Controls the health restored from Life Drain activation. Flat values will add to
 
 ---
 
-## Extra Jump Count
+### Extra Jump Count
 
 **Id:** 'extra_jump_count'
 
@@ -234,7 +236,7 @@ Mobs cannot utilize extra jumps.
 
 ---
 
-## Airdash Count
+### Airdash Count
 
 **Id:** 'airdash_count'
 
