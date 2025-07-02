@@ -56,6 +56,9 @@ Enchantments are added by 4 of Cartographer's Datapacks. Custom Attributes, Cust
 
 ## Cartographer Enchant Rework
 
+<details>
+<summary>(Click for All Enchants)</summary>
+
 ### Hazard Protection
 
 **Max Level:** 10
@@ -83,6 +86,10 @@ Provides the wearer with [8% * level] melee damage resistance. Like Protection, 
 **Enchant Id:** `cartographer_enchantment_rework:ranged_protection`
 
 Provides the wearer with [8% * level] projectile damage resistance. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+
+---
+
+</details>
 
 ---
 
