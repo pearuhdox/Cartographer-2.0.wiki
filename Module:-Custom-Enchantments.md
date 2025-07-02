@@ -99,6 +99,9 @@ All Custom Attributes Enchantments add attributes to the player. It is not recom
 
 ---
 
+<details>
+<summary>(Click for Vanilla Attribute Enchants)</summary>
+
 ### Agility
 
 **Max Level:** 3
@@ -106,16 +109,6 @@ All Custom Attributes Enchantments add attributes to the player. It is not recom
 **Enchant Id:** `cartographer_custom_attributes:vanilla/agility`
 
 Provides the wearer with +1 Block of Jump Strength attribute per level.
-
----
-
-### Amplitude
-
-**Max Level:** 10
-**Allowed On Mobs:** Yes
-**Enchant Id:** `cartographer_custom_attributes:custom/amplitude`
-
-Provides the wearer with [10% * level] AoE Size Attribute, increasing the size of all AoE effects in Cartographer.
 
 ---
 
@@ -129,16 +122,6 @@ Provides the wearer with [4% * level] Movement Speed attribute.
 
 ---
 
-### Cloudstep
-
-**Max Level:** 1
-**Allowed On Mobs:** No
-**Enchant Id:** `cartographer_custom_attributes:custom/cloudstep`
-
-Provides the wearer with +1 Extra Jump Count Attribute.
-
----
-
 ### Dexterity
 
 **Max Level:** 10
@@ -146,18 +129,6 @@ Provides the wearer with +1 Extra Jump Count Attribute.
 **Enchant Id:** `cartographer_custom_attributes:vanilla/dexterity`
 
 Provides the wearer with [10% * level] Attack Speed attribute.
-
----
-
-### Echo
-
-**Max Level:** 10
-**Allowed On Mobs:** Yes
-**Enchant Id:** `cartographer_custom_attributes:custom/echo`
-
-Provides the holder with +1 Restrike Hit attribute per level. Additionally, provides +2.0 Restrike Hit Chance attribute regardless of level. Additionally, provides -1 Restrike Hit Rate every 2 additional levels.
-
-In short, provides the holder with +1 Restrike Hit with this weapon per level, increasing in restrike speed with additional levels.
 
 ---
 
@@ -198,6 +169,64 @@ Provides the user with [(7 + [level^2]/4)] Mining Efficiency Attribute.
 **Enchant Id:** `cartographer_custom_attributes:vanilla/immovable`
 
 Provides the user with [0.1 * level] Knockback Resistance Attribute.
+
+---
+
+
+### Traveling
+
+**Max Level:** 3
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:vanilla/traveling`
+
+Provides the user with [1 * level] Step Height Attribute.
+
+---
+
+### Vitality
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:vanilla/vitality`
+
+Provides the user with [5% * level] Max Health Attribute.
+
+---
+
+</details>
+
+<details>
+<summary>(Click for Custom Attribute Enchants)</summary>
+
+### Amplitude
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:custom/amplitude`
+
+Provides the wearer with [10% * level] AoE Size Attribute, increasing the size of all AoE effects in Cartographer.
+
+---
+
+### Cloudstep
+
+**Max Level:** 1
+**Allowed On Mobs:** No
+**Enchant Id:** `cartographer_custom_attributes:custom/cloudstep`
+
+Provides the wearer with +1 Extra Jump Count Attribute.
+
+---
+
+### Echo
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_attributes:custom/echo`
+
+Provides the holder with +1 Restrike Hit attribute per level. Additionally, provides +2.0 Restrike Hit Chance attribute regardless of level. Additionally, provides -1 Restrike Hit Rate every 2 additional levels.
+
+In short, provides the holder with +1 Restrike Hit with this weapon per level, increasing in restrike speed with additional levels.
 
 ---
 
@@ -277,27 +306,10 @@ In short, provides the holder with +1 Chaining Hit with this weapon per level, w
 
 Provides the holder with [10% per level] Precise Hit Chance Attribute.
 
----
-
-### Traveling
-
-**Max Level:** 3
-**Allowed On Mobs:** Yes
-**Enchant Id:** `cartographer_custom_attributes:vanilla/traveling`
-
-Provides the user with [1 * level] Step Height Attribute.
+</details>
 
 ---
 
-### Vitality
-
-**Max Level:** 10
-**Allowed On Mobs:** Yes
-**Enchant Id:** `cartographer_custom_attributes:vanilla/vitality`
-
-Provides the user with [5% * level] Max Health Attribute.
-
----
 
 ### Windborn
 
