@@ -332,7 +332,12 @@ Kill enchantments will also trigger when the user breaks a spawner, if the encha
 
 ---
 
-### Bracing
+### On Kill Enchantments
+
+<details>
+<summary>(Click for Vanilla Attribute Enchants)</summary>
+
+#### Bracing
 
 **Max Level:** 10
 **Allowed On Mobs:** No
@@ -344,19 +349,7 @@ When the user kills an entity, they gain +1 Barricade Custom Status for 15 secon
 
 ---
 
-### Evasion
-
-**Max Level:** 10
-**Allowed On Mobs:** Yes
-**Enchant Id:** `cartographer_custom_statuses:passive/evasion`
-
-The user passively gains a [4% per level] Evasion Custom Status.
-
-*The user has a (4% per level) to dodge a hit.*
-
----
-
-### Hastiness
+#### Hastiness
 
 **Max Level:** 10
 **Allowed On Mobs:** No
@@ -366,7 +359,7 @@ When the user kills an entity, they gain a (10% * level) increase to Attack Spee
 
 ---
 
-### Lifeblood
+#### Lifeblood
 
 **Max Level:** 10
 **Allowed On Mobs:** No
@@ -376,7 +369,7 @@ When the user kills an entity, they gain (1 * level) Absorption Health that last
 
 ---
 
-### Mightiness
+#### Mightiness
 
 **Max Level:** 10
 **Allowed On Mobs:** No
@@ -386,31 +379,7 @@ When the user kills an entity, they gain a (10% * level) increase to Attack Dama
 
 ---
 
-### Nullifying
-
-**Max Level:** 10
-**Allowed On Mobs:** Yes
-**Enchant Id:** `cartographer_custom_statuses:passive/nullifying`
-
-The user passively gains a Nullifying Custom Status. The recharge time of this status is 15 seconds at level 1, reducing by 10% remaining duration per level.
-
-*The user negates the next instance of damage. This effect recharges in 15 seconds, reduced by additional levels.*
-
----
-
-### Regeneration
-
-**Max Level:** 10
-**Allowed On Mobs:** Yes
-**Enchant Id:** `cartographer_custom_statuses:passive/regeneration`
-
-The user passively gains a Regeneration Custom Status. This heals them at a rate of 1 health per 5 seconds at level 1, reducing by 10% remaining time per level.
-
-*The user heals over time 1 health every 5 seconds, quickened by additional levels.*
-
----
-
-### Sapper
+#### Sapper
 
 **Max Level:** 10
 **Allowed On Mobs:** No
@@ -420,21 +389,7 @@ When the user kills an entity, the user receives an instant heal of (1 * level) 
 
 ---
 
-### Shielding
-
-**Max Level:** 10
-**Allowed On Mobs:** Yes
-**Enchant Id:** `cartographer_custom_statuses:passive/shielding`
-
-The user passively gains an Absorption Custom Status when out of combat. This status recharges 1 Absorption every 3 seconds, reducing by 15% remaining time per level. Additionally, the cap of Absorption starts at 6, and increases by 2 per additional level, to a max of 12.
-
-The effect will pause for 8 seconds if the user takes damage but has Absorption remaining, and will pause for 16 seconds if the user exhausts all of their Absorption.
-
-*The user will generate an Absorption when they have not recently taken damage, the potency of which improves per level. The effect pauses when damage is taken.*
-
----
-
-### Stealthiness
+#### Stealthiness
 
 **Max Level:** 5
 **Allowed On Mobs:** No
@@ -446,13 +401,72 @@ When the user kills an entity, the user gains a Stealth Custom Status for 6 seco
 
 ---
 
-### Swiftness
+#### Swiftness
 
 **Max Level:** 10
 **Allowed On Mobs:** No
 **Enchant Id:** `cartographer_custom_statuses:kill/swiftness`
 
 When the user kills an entity, they gain a (10% * level) increase to Movement Speed. This bonus lasts for 10 seconds.
+
+---
+
+</details>
+
+### Passive Enchantments
+
+<details>
+<summary>(Click for Vanilla Attribute Enchants)</summary>
+
+#### Evasion
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_statuses:passive/evasion`
+
+The user passively gains a [4% per level] Evasion Custom Status.
+
+*The user has a (4% per level) to dodge a hit.*
+
+---
+
+#### Nullifying
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_statuses:passive/nullifying`
+
+The user passively gains a Nullifying Custom Status. The recharge time of this status is 15 seconds at level 1, reducing by 10% remaining duration per level.
+
+*The user negates the next instance of damage. This effect recharges in 15 seconds, reduced by additional levels.*
+
+---
+
+#### Regeneration
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_statuses:passive/regeneration`
+
+The user passively gains a Regeneration Custom Status. This heals them at a rate of 1 health per 5 seconds at level 1, reducing by 10% remaining time per level.
+
+*The user heals over time 1 health every 5 seconds, quickened by additional levels.*
+
+---
+
+#### Shielding
+
+**Max Level:** 10
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_statuses:passive/shielding`
+
+The user passively gains an Absorption Custom Status when out of combat. This status recharges 1 Absorption every 3 seconds, reducing by 15% remaining time per level. Additionally, the cap of Absorption starts at 6, and increases by 2 per additional level, to a max of 12.
+
+The effect will pause for 8 seconds if the user takes damage but has Absorption remaining, and will pause for 16 seconds if the user exhausts all of their Absorption.
+
+*The user will generate an Absorption when they have not recently taken damage, the potency of which improves per level. The effect pauses when damage is taken.*
+
+</details>
 
 ---
 
