@@ -26,8 +26,9 @@ This is a list of every custom attribute added by Cartographer - Custom Attribut
 
 `Id` is the name of the attribute used in custom data for an item.
 
+### Ranged Damage
 <details>
-<summary>**Ranged Damage**</summary>
+<summary>(Click For Details)</summary>
 
 **Id:** 'ranged_damage'
 
