@@ -35,6 +35,7 @@ This is a list of every custom attribute added by Cartographer - Custom Attribut
 Controls the damage of projectiles the user fires or throws, such as arrows, tridents, snowballs, or potions.
 
 </details>
+
 ---
 
 ### Ranged Velocity
