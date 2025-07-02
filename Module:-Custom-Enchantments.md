@@ -806,10 +806,10 @@ When you take direct damage, your next attack within 8 seconds deals an addition
 
 </details>
 
+### Passive Other Enchantments
+
 <details>
 <summary>(Click for Passive Other Enchants)</summary>
-
-### Passive Other Enchantments
 
 #### Reconstruction
 
