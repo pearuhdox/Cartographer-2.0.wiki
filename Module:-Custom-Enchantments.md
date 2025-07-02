@@ -306,10 +306,7 @@ In short, provides the holder with +1 Chaining Hit with this weapon per level, w
 
 Provides the holder with [10% per level] Precise Hit Chance Attribute.
 
-</details>
-
 ---
-
 
 ### Windborn
 
@@ -318,6 +315,8 @@ Provides the holder with [10% per level] Precise Hit Chance Attribute.
 **Enchant Id:** `cartographer_custom_attributes:custom/windborn`
 
 Provides the user with +1 Airdash Attribute.
+
+</details>
 
 ---
 
