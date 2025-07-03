@@ -242,3 +242,18 @@ Example Summon: `summon minecraft:evoker ~ ~ ~ {Tags:["ca.listen_summon"],data:{
 When the following tag is applied to a mob, the corresponding command will be run whenever the mob would summon vexes.
 
 ---
+
+### Timer Listener
+Tags: `ca.listen_timer`
+
+Example Summon: `summon minecraft:zombie ~ ~ ~ {Tags:["ca.listen_timer"],data:{listen_timer:"say test",listen_timer_chance:50,listen_timer_count:20}}
+
+When the following tag is applied to a mob, it will attempt to run this listener function every interval of time. This will run unless the mob is given the tag `ca.stop_listen_timer` at any time, which will instantly cancel the queued event for this timer.
+
+Additional Parameters:
+
+- listen_timer_chance: the chance that this listener will activate each interval. When unset (0) it defaults to 100% chance.
+
+- listen_timer_count: the number of ticks this takes to activate.
+
+---
