@@ -212,7 +212,7 @@ Controls the damage of any lucky hit. Any flat damage added is in addition to th
 
 **Id:** 'chaining_hit_chance'
 
-Controls the chance of which any direct attack from the user is a "chaining attack" spreading its damage to another nearby target. With no other relevant attributes specified, the attack will chain to 1 nearby enemy (nearby is 8 blocks, increased by AoE Size) and deal 25% of the original hit as the same damage type. The chance of this occuring is slightly reduced on ranged attacks. Flat Values and Percentages will add to this chance at an equal level. Values above 100% will make the reduced chance on alternate types of attacks less impactful.
+Controls the chance of which any direct attack from the user is a "chaining attack" spreading its damage to another nearby target. With no other relevant attributes specified, the attack will chain to 1 nearby enemy (nearby is 8 blocks, increased by AoE Size) and deal 50% of the original hit as the same damage type. Each successive mob in the chain (if there are more hits) takes 50% of the damage of the mob from the previous chained hit. The chance of this occuring is slightly reduced on ranged attacks. Flat Values and Percentages will add to this chance at an equal level. Values above 100% will make the reduced chance on alternate types of attacks less impactful.
 
 As a note, mobs cannot use Chaining Hits.
 
@@ -238,7 +238,7 @@ Controls the damage of a user's "chaining attacks". Any flat damage added is in 
 
 **Id:** 'chaining_hit_amount'
 
-Controls the chain count of a user's "chaining attacks". Any additional +1 value to this attribute will increase the chained entity count by 1. Percentage values will increase the chained hit count, but decimal values will always be rounded down to the nearest whole number.
+Controls the chain count of a user's "chaining attacks". Any additional +1 value to this attribute will increase the chained entity count by 1. Percentage values will increase the chained hit count, but decimal values will always be rounded down to the nearest whole number. Each additional chained enemy will take 50% less damage from the chaining hit than the previous one.
 
 </details>
 
