@@ -228,7 +228,7 @@ Provides the wearer with +1 Extra Jump Count Attribute.
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_attributes:custom/echo`
 
-Provides the holder with +1 Restrike Hit attribute per level. Additionally, provides +2.0 Restrike Hit Chance attribute regardless of level. Additionally, provides -1 Restrike Hit Rate every 2 additional levels.
+Provides the holder with +1 Restrike Hit attribute per level. Additionally, provides a guaranteed Restrike Hit regardless of level. Additionally, provides -1 Restrike Hit Rate every 2 additional levels.
 
 In short, provides the holder with +1 Restrike Hit with this weapon per level, increasing in restrike speed with additional levels.
 
@@ -296,7 +296,7 @@ Provides the user with [10% * level] AoE Damage Attribute, increasing the damage
 **Allowed On Mobs:** No
 **Enchant Id:** `cartographer_custom_attributes:custom/reverb`
 
-Provides the holder with +1 Chaining Amount attribute per level. Additionally, provides +2.0 Chaining Chance attribute regardless of level.
+Provides the holder with +1 Chaining Amount attribute per level. Additionally, provides a guaranteed Chaining Hit regardless of level.
 
 In short, provides the holder with +1 Chaining Hit with this weapon per level, with chains doing 25% of the weapon's damage.
 
