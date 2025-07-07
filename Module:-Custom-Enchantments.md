@@ -65,7 +65,7 @@ Enchantments are added by 4 of Cartographer's Datapacks. Custom Attributes, Cust
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_enchantment_rework:hazard_protection`
 
-Provides the wearer with [8% * level] fire, explosion, and magic damage resistance. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+Provides the wearer with [4% * level] fire, explosion, and magic damage resistance. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
 ---
 
@@ -75,7 +75,7 @@ Provides the wearer with [8% * level] fire, explosion, and magic damage resistan
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_enchantment_rework:melee_protection`
 
-Provides the wearer with [8% * level] melee damage resistance. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+Provides the wearer with [4% * level] melee damage resistance. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
 ---
 
@@ -85,7 +85,7 @@ Provides the wearer with [8% * level] melee damage resistance. Like Protection, 
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_enchantment_rework:ranged_protection`
 
-Provides the wearer with [8% * level] projectile damage resistance. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+Provides the wearer with [4% * level] projectile damage resistance. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
 </details>
 
@@ -493,11 +493,11 @@ When you take direct damage, gain (2% * level) Movement Speed for 8 seconds, sta
 
 #### Bulwark
 
-**Max Level:** 10 (Effective: 7)
+**Max Level:** 10
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/bulwark`
 
-Receive (12% * level) enchantment resistance from repeated attacks within the last 3 seconds. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+Receive (8% * level) enchantment resistance from repeated attacks within the last 3 seconds. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
 ---
 
@@ -507,7 +507,7 @@ Receive (12% * level) enchantment resistance from repeated attacks within the la
 **Allowed On Mobs:** No
 **Enchant Id:** `cartographer_custom_enchantments:passive/courageous`
 
-Receive (3% * level) enchantment resistance for every hostile mob targeting you. This caps at 4 mobs targeting you. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+Receive (2% * level) enchantment resistance for every hostile mob targeting you. This caps at 4 mobs targeting you. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
 ---
 
@@ -555,31 +555,31 @@ When you take direct damage, gain (2% * level) Attack Damage for 8 seconds, stac
 
 #### Hardened
 
-**Max Level:** 10 (Effective: 7)
+**Max Level:** 10
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/hardened`
 
-Receive (12% * level) enchantment resistance to damage if its type is identical to the last type of damage you took. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+Receive (8% * level) enchantment resistance to damage if its type is identical to the last type of damage you took. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
 ---
 
 #### Inertia
 
-**Max Level:** 10 (Effective: 7)
+**Max Level:** 10
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/inertia`
 
-Gain Inertia Stacks from moving, sprinting, and attacking. When the user take direct damage from an entity, consume Inertia Stacks to take (12% * level) reduced damage. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+Gain Inertia Stacks from moving, sprinting, and attacking. When the user take direct damage from an entity, consume Inertia Stacks to take (8% * level) reduced damage. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
 ---
 
 #### Poise
 
-**Max Level:** 10 (Effective: 7)
+**Max Level:** 10
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/poise`
 
-Receive (12% * level) enchantment resistance if you are above 50% of your Max Health. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+Receive (8% * level) enchantment resistance if you are above 50% of your Max Health. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
 ---
 
@@ -589,7 +589,7 @@ Receive (12% * level) enchantment resistance if you are above 50% of your Max He
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/sidestep`
 
-Receive (12% * level) enchantment resistance if you have not taken a direct attack within the last 3 seconds. Receive (6% * level) enchantment resistance if you have not taken a direct attack within the last 1.5 seconds. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+Receive (8% * level) enchantment resistance if you have not taken a direct attack within the last 3 seconds. Receive (6% * level) enchantment resistance if you have not taken a direct attack within the last 1.5 seconds. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
 ---
 
@@ -599,7 +599,7 @@ Receive (12% * level) enchantment resistance if you have not taken a direct atta
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/steadfast`
 
-Receive (12% * level) enchantment resistance if you are below 50% of your Max Health. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+Receive (8% * level) enchantment resistance if you are below 50% of your Max Health. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
 ---
 
@@ -609,7 +609,7 @@ Receive (12% * level) enchantment resistance if you are below 50% of your Max He
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/tenacity`
 
-Receive 1 stack of Tenacity every time you regenerate 10% of your Max HP, maxing at 4 stacks. Each stack of Tenacity lasts 5 seconds, and each stack grants (3% * level) damage resistance. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+Receive 1 stack of Tenacity every time you regenerate 10% of your Max HP, maxing at 4 stacks. Each stack of Tenacity lasts 5 seconds, and each stack grants (2% * level) damage resistance. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
 ---
 
@@ -619,7 +619,7 @@ Receive 1 stack of Tenacity every time you regenerate 10% of your Max HP, maxing
 **Allowed On Mobs:** No
 **Enchant Id:** `cartographer_custom_enchantments:passive/unseen`
 
-Receive (12% * level) enchantment resistance when only being targeted by 1 mob. This value is reduced by (3% * level) for every hostile mob targeting you. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
+Receive (8% * level) enchantment resistance when only being targeted by 1 mob. This value is reduced by (3% * level) for every hostile mob targeting you. Like Protection, damage resistance from all enchantments is additive and caps at 80% regardless of source.
 
 ---
 
