@@ -324,6 +324,8 @@ Controls the health restored from Life Drain activation. Flat values will add to
 
 Controls the number of extra jumps the player gets to make while airborne before touching the ground again. Every +1 of the attribute will add 1 additional airborne jump, with decimals being rounded down to the nearest whole number. The number of extra jumps can never be below 0. Extra jumps can be activated by pressing the jump key while airborne.
 
+When the player has both Double Jumps and Airdashes, all Double Jumps will be consumed first, then Airdashes.
+
 Mobs cannot utilize extra jumps.
 
 </details>
@@ -336,7 +338,9 @@ Mobs cannot utilize extra jumps.
 
 **Id:** 'airdash_count'
 
-Controls the number of airdashes the player gets to make while airborne before touching the ground again. Every +1 of the attribute will add 1 additional airdash, with decimals being rounded down to the nearest whole number. The number of airdashes can never be below 0. Airdashes are activated by pressing the Sprint button while airborne, and will propel the player forward rather than upwards.
+Controls the number of airdashes the player gets to make while airborne before touching the ground again. Every +1 of the attribute will add 1 additional airdash, with decimals being rounded down to the nearest whole number. The number of airdashes can never be below 0. Airdashes are activated by pressing the Jump button while airborne, and will propel the player forward rather than upwards.
+
+When the player has both Airdashes and Double Jumps, all Double Jumps will be consumed first, then Airdashes.
 
 Mobs cannot utilize airdashes.
 
