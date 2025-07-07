@@ -347,6 +347,8 @@ When the user kills an entity, they gain +1 Barricade Custom Status for 15 secon
 
 *The user gains 1 shield every kill that blocks the next instance of damage, and can store up to (level) shields.*
 
+When equipped to a mob, if the mob sees a nearby mob die within 16 blocks, the enchant activates for the equipped mob.
+
 ---
 
 #### Hastiness
@@ -367,6 +369,8 @@ When the user kills an entity, they gain a (10% * level) increase to Attack Spee
 
 When the user kills an entity, they gain (1 * level) Absorption Health that lasts for 15 seconds. This can be stacked up to (4 * level) Absorption Health.
 
+When equipped to a mob, if the mob sees a nearby mob die within 16 blocks, the enchant activates for the equipped mob.
+
 ---
 
 #### Mightiness
@@ -377,6 +381,8 @@ When the user kills an entity, they gain (1 * level) Absorption Health that last
 
 When the user kills an entity, they gain a (10% * level) increase to Attack Damage. This bonus lasts for 10 seconds.
 
+When equipped to a mob, if the mob sees a nearby mob die within 16 blocks, the enchant activates for the equipped mob.
+
 ---
 
 #### Sapper
@@ -386,6 +392,8 @@ When the user kills an entity, they gain a (10% * level) increase to Attack Dama
 **Enchant Id:** `cartographer_custom_statuses:kill/sapper`
 
 When the user kills an entity, the user receives an instant heal of (1 * level) Health.
+
+When equipped to a mob, if the mob sees a nearby mob die within 16 blocks, the enchant activates for the equipped mob.
 
 ---
 
@@ -399,6 +407,8 @@ When the user kills an entity, the user gains a Stealth Custom Status for 6 seco
 
 *When the user kills an entity, they become Invisible to all mobs for 6 seconds, except for mobs within 18 - (3 * level) blocks. This effect ends early if the user attacks an entity or takes damage.*
 
+When equipped to a mob, if the mob sees a nearby mob die within 16 blocks, the enchant activates for the equipped mob.
+
 ---
 
 #### Swiftness
@@ -408,6 +418,8 @@ When the user kills an entity, the user gains a Stealth Custom Status for 6 seco
 **Enchant Id:** `cartographer_custom_statuses:kill/swiftness`
 
 When the user kills an entity, they gain a (10% * level) increase to Movement Speed. This bonus lasts for 10 seconds.
+
+When equipped to a mob, if the mob sees a nearby mob die within 16 blocks, the enchant activates for the equipped mob.
 
 ---
 
