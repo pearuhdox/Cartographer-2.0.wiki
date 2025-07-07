@@ -160,7 +160,7 @@ Provides the user with [5% * level] Attack Damage Attribute.
 **Allowed On Mobs:** No
 **Enchant Id:** `cartographer_custom_attributes:vanilla/handling`
 
-Provides the user with [(7 + [level^2]/4)] Mining Efficiency Attribute.
+Provides the user with [3 * level] Mining Efficiency Attribute.
 
 ---
 
@@ -638,7 +638,7 @@ Receive (12% * level) enchantment resistance when only being targeted by 1 mob. 
 
 On kill, create an explosive slime that attacks nearby entities, exploding after 6 seconds. Slimes deal damage based on your weapon damage and explode after time ends.
 
-Additional levels will allow the slimes to split into 2 slimes +1/+2/+3/+4 times when they explode. After Level 5, damage increases instead. Split slimes deal less damage in a smaller area, and have smaller health pools.
+Slimes have a 50% chance to split on explosion, up to 2 times. Slimes deal (20% hit damage per level / 1.5 per level) damage, whichever is higher.
 
 When equipped by mobs, their death creates a hostile Aberration instead.
 
@@ -664,7 +664,11 @@ When worn by a mob, Deadeye fires arrows at proportional damage strength instead
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/eruption`
 
-Hitting an entity for the first time with any damage will create an explosion centered on that entity. Additional levels increase explosion damage. (Eruption can reoccur on a mob after 15 seconds.) Eruption cannot damage players through blocks.
+Hitting an entity for the first time with any damage will create an explosion centered on that entity. The explosion deals damage based on weapon damage. (Eruption can reoccur on a mob after 15 seconds.) Eruption cannot damage players through blocks.
+
+Eruption deals (15% hit damage per level / 1.25 per level) damage, whichever is higher.
+
+Damage from Eruption and Soulfire cannot activate Eruption.
 
 When placed on a pickaxe, this enchantment activates when you begin to break a spawner, using the level on the pickaxe.
 
@@ -690,6 +694,9 @@ Mobs retain the bonus for 1.5 seconds after landing from their fall, in which th
 
 Moving and attacking charges up Induction. When fully charged, your next attack will unleash a spark of chain lightning that damages nearby entities. The spark's damage is based on level and based on the weapon used.
 
+Induction deals (40% hit damage per level / 2 per level) damage, whichever is higher.
+
+
 When placed on a pickaxe, this enchantment charges when breaking spawners and moving, and will activate when fully charged.
 
 ---
@@ -712,6 +719,8 @@ Moving and attacking builds stacks of Momentum. When fully stacked, your next Me
 
 Attacking an entity has a chance to create a planetoid projectile that orbits you. The projectile deals damage to enemies it contacts based on your attacking weapon, and hits up to 4 entities before being destroyed.
 
+Orbit deals (15% hit damage per level / 1.25 per level) damage, whichever is higher.
+
 Mob owned planetoids only last for 2 hits instead and move slower.
 
 When placed on a pickaxe, this enchantment activates when you begin to break a spawner, using the level on the pickaxe.
@@ -725,6 +734,8 @@ When placed on a pickaxe, this enchantment activates when you begin to break a s
 **Enchant Id:** `cartographer_custom_enchantments:passive/quake`
 
 On kill, create a tremor at the enemy's position that deals damage to enemies within it. The tremor can be jumped over and pillared over. Additional levels increase the tremor damage.
+
+Quake deals (15% hit damage per level / 1.5 per level) damage, whichever is higher.
 
 When equipped by mobs, their death creates a tremor instead.
 
@@ -740,6 +751,10 @@ When placed on a pickaxe, this enchantment activates when you break a spawner, u
 
 Hitting an entity for the first time with any damage will create a wisp that attacks the nearest 4 entities after a short delay. Additional levels increase projectile damage. (Soulfire can reoccur on a mob after 15 seconds.) Soulfire cannot target players through blocks.
 
+Soulfire deals (20% hit damage per level / 1.5 per level) damage, whichever is higher.
+
+Damage from Soulfire and Eruption cannot activate Soulfire.
+
 When equipped by mobs, Soulfire wisps will instead launch Blaze fireballs at nearby players. The number of fireballs launched is (2 + level).
 
 When placed on a pickaxe, this enchantment activates when you begin to break a spawner, using the level on the pickaxe.
@@ -754,6 +769,8 @@ When placed on a pickaxe, this enchantment activates when you begin to break a s
 
 Attacking an entity has a chance to create a meteor projectile that will land near the attacked entity. The meteor deals damage based the attacking weapon when it lands, and increases with enchantment level.
 
+Starfall deals (15% hit damage per level / 1.25 per level) damage, whichever is higher.
+
 When placed on a pickaxe, this enchantment activates when you begin to break a spawner, using the level on the pickaxe.
 
 ---
@@ -765,6 +782,8 @@ When placed on a pickaxe, this enchantment activates when you begin to break a s
 **Enchant Id:** `cartographer_custom_enchantments:passive/storm`
 
 Moving and attacking charges up Storm. When fully charged, your next attack will unleash a storm that deals damage based on your attacking weapon over time. The storm's duration will be increased by 1.5 seconds per level of Storm.
+
+Storms deal (15% hit damage per level / 1 per level) damage, whichever is higher.
 
 When placed on a pickaxe, this enchantment charges when breaking spawners and moving, and will activate when fully charged.
 
