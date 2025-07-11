@@ -246,7 +246,7 @@ When the following tag is applied to a mob, the corresponding command will be ru
 ### Timer Listener
 Tags: `ca.listen_timer`
 
-Example Summon: `summon minecraft:zombie ~ ~ ~ {Tags:["ca.listen_timer"],data:{listen_timer:"say test",listen_timer_chance:50,listen_timer_count:20}}
+Example Summon: `summon minecraft:zombie ~ ~ ~ {Tags:["ca.listen_timer"],data:{listen_timer:"say test",listen_timer_chance:50,listen_timer_count:20}}`
 
 When the following tag is applied to a mob, it will attempt to run this listener function every interval of time. This will run unless the mob is given the tag `ca.stop_listen_timer` at any time, which will instantly cancel the queued event for this timer.
 
