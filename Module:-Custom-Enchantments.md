@@ -650,7 +650,7 @@ Receive (8% * level) enchantment resistance when only being targeted by 1 mob. T
 
 On kill, create an explosive slime that attacks nearby entities, exploding after 6 seconds. Slimes deal damage based on your weapon damage and explode after time ends.
 
-Slimes have a 50% chance to split on explosion, up to 2 times. Slimes deal (20% hit damage per level / 1.5 per level) damage, whichever is higher.
+Slimes have a 50% chance to split on explosion, up to 2 times. Slimes deal (20% hit damage per level / 2) damage, whichever is higher.
 
 When equipped by mobs, their death creates a hostile Aberration instead.
 
@@ -678,7 +678,7 @@ When worn by a mob, Deadeye fires arrows at proportional damage strength instead
 
 Hitting an entity for the first time with any damage will create an explosion centered on that entity. The explosion deals damage based on weapon damage. (Eruption can reoccur on a mob after 15 seconds.) Eruption cannot damage players through blocks.
 
-Eruption deals (15% hit damage per level / 1.25 per level) damage, whichever is higher.
+Eruption deals (20% hit damage per level / 2) damage, whichever is higher.
 
 Damage from Eruption and Soulfire cannot activate Eruption.
 
@@ -706,7 +706,7 @@ Mobs retain the bonus for 1.5 seconds after landing from their fall, in which th
 
 Moving and attacking charges up Induction. When fully charged, your next attack will unleash a spark of chain lightning that damages nearby entities. The spark's damage is based on level and based on the weapon used.
 
-Induction deals (40% hit damage per level / 2 per level) damage, whichever is higher.
+Induction deals (40% hit damage per level / 3) damage, whichever is higher.
 
 
 When placed on a pickaxe, this enchantment charges when breaking spawners and moving, and will activate when fully charged.
@@ -731,7 +731,7 @@ Moving and attacking builds stacks of Momentum. When fully stacked, your next Me
 
 Attacking an entity has a chance to create a planetoid projectile that orbits you. The projectile deals damage to enemies it contacts based on your attacking weapon, and hits up to 4 entities before being destroyed.
 
-Orbit deals (15% hit damage per level / 1.25 per level) damage, whichever is higher.
+Orbit deals (15% hit damage per level / 2) damage, whichever is higher.
 
 Mob owned planetoids only last for 2 hits instead and move slower.
 
@@ -747,7 +747,7 @@ When placed on a pickaxe, this enchantment activates when you begin to break a s
 
 On kill, create a tremor at the enemy's position that deals damage to enemies within it. The tremor can be jumped over and pillared over. Additional levels increase the tremor damage.
 
-Quake deals (15% hit damage per level / 1.5 per level) damage, whichever is higher.
+Quake deals (20% hit damage per level / 3) damage, whichever is higher.
 
 When equipped by mobs, their death creates a tremor instead.
 
@@ -763,7 +763,7 @@ When placed on a pickaxe, this enchantment activates when you break a spawner, u
 
 Hitting an entity for the first time with any damage will create a wisp that attacks the nearest 4 entities after a short delay. Additional levels increase projectile damage. (Soulfire can reoccur on a mob after 15 seconds.) Soulfire cannot target players through blocks.
 
-Soulfire deals (20% hit damage per level / 1.5 per level) damage, whichever is higher.
+Soulfire deals (20% hit damage per level / 3) damage, whichever is higher.
 
 Damage from Soulfire and Eruption cannot activate Soulfire.
 
@@ -781,7 +781,7 @@ When placed on a pickaxe, this enchantment activates when you begin to break a s
 
 Attacking an entity has a chance to create a meteor projectile that will land near the attacked entity. The meteor deals damage based the attacking weapon when it lands, and increases with enchantment level.
 
-Starfall deals (15% hit damage per level / 1.25 per level) damage, whichever is higher.
+Starfall deals (15% hit damage per level / 3 per level) damage, whichever is higher.
 
 When placed on a pickaxe, this enchantment activates when you begin to break a spawner, using the level on the pickaxe.
 
@@ -793,9 +793,9 @@ When placed on a pickaxe, this enchantment activates when you begin to break a s
 **Allowed On Mobs:** Yes
 **Enchant Id:** `cartographer_custom_enchantments:passive/storm`
 
-Moving and attacking charges up Storm. When fully charged, your next attack will unleash a storm that deals damage based on your attacking weapon over time. The storm's duration will be increased by 1.5 seconds per level of Storm.
+Moving and attacking charges up Storm. When fully charged, your next attack will unleash a storm that deals damage based on your attacking weapon over time. The storm's duration will be increased by 1.5 seconds per level of Storm. (Lasts for 6 seconds at level 1).
 
-Storms deal (15% hit damage per level / 1 per level) damage, whichever is higher.
+Storms deal (15% hit damage per level / 2) damage, whichever is higher.
 
 When placed on a pickaxe, this enchantment charges when breaking spawners and moving, and will activate when fully charged.
 
@@ -1298,11 +1298,11 @@ Projectiles from this ranged weapon will redirect towards entities that are with
 
 ---
 
-#### Fleetfoot
+#### Dodgeroll
 
 **Max Level:** 1
 **Allowed On Mobs:** Yes
-**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/fleetfoot`
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/dodgeroll`
 
 When charging this ranged weapon, the user will dash in the direction they were moving.
 
@@ -1310,6 +1310,15 @@ This also activates when using any enchant that charges/channels the item, such 
 
 When on mobs, the mob will dash in the direction it is moving every 5 seconds.
 
+---
+
+#### Fleetfoot
+
+**Max Level:** 1
+**Allowed On Mobs:** Yes
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/fleetfoot`
+
+When charging this ranged weapon, shield, or other usable item, your movement speed is reduced by 10% less per level.
 ---
 
 #### Grappling
