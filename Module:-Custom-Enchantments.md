@@ -1131,11 +1131,11 @@ This also activates when using any enchant that charges/channels the item, such 
 <details>
 <summary>(Click for Unique Weapon Melee Enchants)</summary>
 
-#### Ambushing
+#### Ambush
 
 **Max Level:** 10
 **Allowed On Mobs:** Yes
-**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/melee/ambushing`
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/melee/ambush`
 
 Holding right click with this melee weapon will charge a teleport. Releasing will teleport the player in front of a mob that they are aiming at with a quick animation. The mob must be within 24 blocks to teleport, and must be actively aimed at.
 
@@ -1161,11 +1161,11 @@ When used by a mob, this will create a cleaving custom attack that replaces norm
 
 ---
 
-#### Lunging
+#### Pounce
 
 **Max Level:** 10
 **Allowed On Mobs:** Yes
-**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/melee/lunging`
+**Enchant Id:** `cartographer_custom_enchantments:weapon/unique/melee/pounce`
 
 Holding right click with this melee weapon will charge a lunge. Releasing will launch the player in the direction they are looking, dealing 50% of the weapon's attack damage attribute to any mob they pass through. While lunging, players are immune to taking damage.
 
