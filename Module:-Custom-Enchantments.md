@@ -1319,6 +1319,7 @@ When on mobs, the mob will dash in the direction it is moving every 5 seconds.
 **Enchant Id:** `cartographer_custom_enchantments:weapon/unique/ranged/fleetfoot`
 
 When charging this ranged weapon, shield, or other usable item, your movement speed is reduced by 10% less per level.
+
 ---
 
 #### Grappling
